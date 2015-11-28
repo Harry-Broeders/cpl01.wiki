@@ -6,4 +6,6 @@ De informatie in dit repository is zoals alle mensenwerk niet
 foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een [issue](https://bitbucket.org/HR_ELEKTRO/cpl01/issues?status=new&status=open://) aan.
 
 ## Antwoorden op 'veel' gestelde vragen:
-- [Hoe maak je nu eigenlijk zo'n programma](tafels_stap_voor_stap.md)?
+
+- [Hoe maak je nu eigenlijk zo'n programma?](tafels_stap_voor_stap.md)
+- [Hoe voorkom ik dat mijn programma rare dingen doet als in plaats van een getal een letter wordt ingetypt?](scanf.md)
