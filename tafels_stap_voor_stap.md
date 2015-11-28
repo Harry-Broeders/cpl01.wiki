@@ -8,8 +8,8 @@ Als je niet weet wat de tafels van vermenigvuldiging zijn, kijk dan op [Wikipedi
 
 Een stap voor stap uitwerking van deze opdracht is gegeven in de volgende documenten:
 
-- [TafelsStapVoorStap.pdf](https://bitbucket.org/HR_ELEKTRO/cpl01/downloads/TafelsStapVoorStap.pdf)<br>Deze versie is bedoeld om (dubbelzijdig) uit te printen.
-- [TafelsStapVoorStapEbook.pdf](https://bitbucket.org/HR_ELEKTRO/cpl01/downloads/TafelsStapVoorStapEbook.pdf)<br>Deze versie is bedoeld om van een scherm te lezen.
+- [TafelsStapVoorStap.pdf](https://bitbucket.org/HR_ELEKTRO/cpl01/downloads/TafelsStapVoorStap.pdf): Deze versie is bedoeld om (dubbelzijdig) uit te printen.
+- [TafelsStapVoorStapEbook.pdf](https://bitbucket.org/HR_ELEKTRO/cpl01/downloads/TafelsStapVoorStapEbook.pdf): Deze versie is bedoeld om van een scherm te lezen.
 
 
 
