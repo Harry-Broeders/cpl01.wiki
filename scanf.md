@@ -2,10 +2,12 @@
 
 Als je in C programma een getal inleest met `scanf` dan gebeuren er vreemde dingen als je in plaats van een getal letters intypt.
 
-Bijvoorbeeld:
+Bijvoorbeeld [probleem.c](https://bitbucket.org/HR_ELEKTRO/cpl01/raw/cb28cf7e964de73a535a778401c88b51963d299e/scanf/progs/probleem.c):
+
 
 ```
-#c
+#!C
+
 #include <stdio.h>
 
 int main(void)
@@ -16,5 +18,17 @@ int main(void)
     printf("Het getal is %d.\n", getal);
     return 0;
 }
+```
+
+Als je dit programma uitvoert en als invoer het woord `Hallo` intypt dan verschijnt de volgende uitvoer:
+
+
+```
+#!none
+
+Geef een geheel getal: Hallo
+Het getal is 55.
+```
+ 
 
  
