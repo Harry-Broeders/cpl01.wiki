@@ -135,9 +135,11 @@ int main(void)
     int getal;
 
     printf("Geef een geheel getal: ");
-    while (scanf("%d", &getal) != 1) {
+    while (scanf("%d", &getal) != 1)
+    {
         char karakter;
-        do {
+        do
+        {
             scanf("%c", &karakter);
         }
         while (karakter != '\n');

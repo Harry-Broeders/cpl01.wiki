@@ -1,4 +1,4 @@
-# Voorbeelden van functies in C.
+# Voorbeelden van functies in C
 
 Op deze pagina vind je diverse C functies. Steeds een stapje moeilijker (en nuttiger).
 
@@ -35,7 +35,8 @@ int main(void)
 #!C
 #include <stdio.h>
 
-int main(void) {
+int main(void)
+{
     void slaRegelsOver(int n);
     slaRegelsOver(2);
     printf("Hallo\n");
@@ -44,9 +45,11 @@ int main(void) {
     return 0;
 }
 
-void slaRegelsOver(int n) {
+void slaRegelsOver(int n)
+{
     int i;
-    for (i = 0; i < n; i = i + 1) {
+    for (i = 0; i < n; i = i + 1)
+    {
         printf("\n");
     }
 }
@@ -59,7 +62,8 @@ void slaRegelsOver(int n) {
 #!C
 #include <stdio.h>
 
-int main(void) {
+int main(void)
+{
     int leesWaardeTussen(char prompt[], int min, int max);
     int begin, eind, stap, i;
     begin = leesWaardeTussen("Geef startwaarde ", -1, 99);
@@ -67,18 +71,22 @@ int main(void) {
     stap = leesWaardeTussen("Geef stap ", 0, eind - begin + 1);
     printf("  i    i^2\n");
     printf("----------\n");
-    for (i = begin; i <= eind; i = i + stap) {
+    for (i = begin; i <= eind; i = i + stap)
+    {
         printf("%3d %6d\n", i, i * i);
     }
     return 0;
 }
 
-int leesWaardeTussen(char prompt[], int min, int max) {
+int leesWaardeTussen(char prompt[], int min, int max)
+{
     int waarde;
-    do {
+    do
+    {
         printf("%s tussen %d en %d: ", prompt, min, max);
         fflush(stdin);
-    } while (scanf("%d", &waarde) != 1 || waarde <= min || waarde >= max);
+    }
+    while (scanf("%d", &waarde) != 1 || waarde <= min || waarde >= max);
     return waarde;
 }
 ```
