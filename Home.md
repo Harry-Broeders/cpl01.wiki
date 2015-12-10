@@ -12,9 +12,7 @@ foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedba
 
 ## Toetsing
 - 2015-2016 kwartaal 2:
-	- [Deeltoets 1.](toetsen/2015-2016/kwartaal_2/examQuestions.pdf)
-		- [Uitwerking versie 1.](toetsen/2015-2016/kwartaal_2/gemiddelde_pos.c)
-		- [Uitwerking versie 2.](toetsen/2015-2016/kwartaal_2/sompos_aantalneg.c)
+	- [Deeltoets 1.](2015-2016-kw2_deeltoets_1.md)
 	- Deeltoets 2.
 	- Herkansing.
 - 2015-2016 kwartaal 4:
