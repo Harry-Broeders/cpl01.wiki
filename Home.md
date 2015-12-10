@@ -7,6 +7,7 @@ foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedba
 
 ## Extra studiemateriaal:
 
+- [Extra oefeningen 1](extra_oefeningen_1.md)
 - [Voorbeelden van functies in C.](functies.md)
 - [Gebruik, op een PC, `double` in plaats van `float`](double.md) 
 
