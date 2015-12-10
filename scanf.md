@@ -81,7 +81,7 @@ Het ingelezen getal is 23.
 ```
 
 ## Oplossing 2 ##
-Het bij oplossing 1 gegeven programma geeft als je een woord intypt voor elke letter een aparte foutmelding. Dat is een beetje overdreven. Je kunt dit in Windows voorkomen door voordat je `scanf` aanroept alle nog aanwezig invoer weg te gooien door `fflush(stdio)` aan te roepen. Het bij oplossing 1 gegeven programma maakt als het inlezen niet lukt nog onderscheid tussen een leesfout en verkeerde invoer. Vaak willen we de `scanf` net zolang herhalen totdat het inlezen is gelukt zonder dat we er in geïnteresseerd zijn waarom het niet lukt.
+Het bij oplossing 1 gegeven programma geeft als je een woord intypt voor elke letter een aparte foutmelding. Dat is een beetje overdreven. Je kunt dit in Windows voorkomen door voordat je `scanf` aanroept alle nog aanwezig invoer weg te gooien door `fflush(stdin)` aan te roepen. Het bij oplossing 1 gegeven programma maakt als het inlezen niet lukt nog onderscheid tussen een leesfout en verkeerde invoer. Vaak willen we de `scanf` net zolang herhalen totdat het inlezen is gelukt zonder dat we er in geïnteresseerd zijn waarom het niet lukt.
 
 [oplossing2.c](https://bitbucket.org/HR_ELEKTRO/cpl01/raw/cb28cf7e964de73a535a778401c88b51963d299e/scanf/progs/oplossing2.c):
 
