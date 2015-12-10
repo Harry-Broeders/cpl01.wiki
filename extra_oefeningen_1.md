@@ -23,17 +23,17 @@ Als je `fflush` nog niet kent, lees dan: [Hoe voorkom ik dat mijn programma rare
 Uitwerking: [evenoneven.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/ffc2a5dbeaf9a8f2f3dfa8369643c6482273326b/extra_oefeningen_1/progs/evenoneven.c?at=master)
 Dit programma is geschreven in C99 en bij het compileren moeten de volgende opties worden gebruikt: `-std=c99 -pedantic -Wall`. 
 
-Mogelijke uitvoer van het bovenstaande programma (de invoer van de gebruiker is *cursief* weergegeven):
+Mogelijke uitvoer van het bovenstaande programma (de invoer van de gebruiker is ook weergegeven):
 
 ```
 #!None
-Geef een geheel getal groter dan of 0 om te stoppen: *7*
-Geef een geheel getal groter dan of 0 om te stoppen: *34*
-Geef een geheel getal groter dan of 0 om te stoppen: *19*
-Geef een geheel getal groter dan of 0 om te stoppen: **-7**
+Geef een geheel getal groter dan of 0 om te stoppen: 7
+Geef een geheel getal groter dan of 0 om te stoppen: 34
+Geef een geheel getal groter dan of 0 om te stoppen: 19
+Geef een geheel getal groter dan of 0 om te stoppen: -7
 Negatief getal genegeerd!
-Geef een geheel getal groter dan of 0 om te stoppen: *101*
-Geef een geheel getal groter dan of 0 om te stoppen: *0*
+Geef een geheel getal groter dan of 0 om te stoppen: 101
+Geef een geheel getal groter dan of 0 om te stoppen: 0
 
 Het aantal even getallen is 1
 Het aantal oneven getallen is 3
