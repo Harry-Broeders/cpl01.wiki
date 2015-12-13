@@ -50,7 +50,7 @@ int main(void)
 ```
 In de uitwerking worden de volgende C-features gebruikt: `int`, vergelijken, booleaanse algebra en functie.
 
-Uitwerking: [isPerfect.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/3b7ceb9606991aa649648f8434c4f0746ea50ee9/extra_oefeningen_2/progs/perfect.c?at=master).
+Uitwerking: [isPerfect.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/31a66d8f66678bb0db79f41155952e2239cd27a4/extra_oefeningen_2/progs/perfect.c?at=master).
 
 Hoewel dit een eenvoudige functie is zijn er toch heel veel mogelijke oplossingen, zie [21 goede antwoorden op een eenvoudige programmeervraag](goede_antwoorden.md).
 
