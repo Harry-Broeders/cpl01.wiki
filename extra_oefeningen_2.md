@@ -11,7 +11,7 @@ Een perfect getal is een getal dat gelijk is aan de som van al zijn eigen delers
 Bijvoorbeeld: 28 is (slechts) deelbaar door 14, 7, 4, 2 en 1 en 14 + 7 + 4 + 2 + 1 = 28, dus 28 is een perfect getal. 
 Zie eventueel voor verdere uitleg [https://nl.wikipedia.org/wiki/Perfect_getal](). 
 Het is nog niet bekend hoeveel perfecte getallen er zijn. 
-Er zijn slechts 5 perfecte getallen die in een variabele van het type `int` passen, namelijk 6, 28, 496, 8128 en 33550336. 
+Er zijn slechts 5 perfecte getallen die in een variabele van het type `int` passen, namelijk `6`, `28`, `496`, `8128` en `33550336`.
 Er zijn veel meer perfecte getallen bekend maar die zijn allemaal groter van 2^31 (twee tot de macht eenendertig) en die passen dus niet in een variabele van het type `int`.
 
 Schrijf een functie `isPerfect` die bepaalt of een getal van het type `int` perfect is. 
@@ -25,7 +25,7 @@ Gebruik het onderstaande programma om de functie `isPerfect` te testen.
 #!C
 int main(void)
 {
-    // testprogramma voor min5
+    // testprogramma voor isPerfect
     if (
         isPerfect(0) == 0 &&
         isPerfect(1) == 0 &&
@@ -137,7 +137,7 @@ Uitwerking: [hextabel.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/3b7ceb960699
 Er is echter geen standaard manier om een integer in het binaire talstelsel af te drukken. 
 Bij sommige implementaties van `printf` is dit mogelijk door `%b` te gebruiken maar in standaard C99 is dit niet toegestaan.
 
-Test of het in Code::Blocks mogelijk is om een integer in het binaire talstelsel af te drukken met `printf("%d (decimaal) = %b (binair)", 186, 186);`. 
+Test of het in Code::Blocks mogelijk is om een integer in het binaire talstelsel af te drukken met `printf("%d (decimaal) = %b (binair)", 189, 189);`. 
 
 Uitwerking: [printf_bin.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/3b7ceb9606991aa649648f8434c4f0746ea50ee9/extra_oefeningen_2/progs/printf_bin.c?at=master).
 
@@ -149,13 +149,15 @@ De uitvoer van dit programma is:
 
 We zullen dus zelf een functie moeten maken om een integer in het binaire talstelsel af te drukken.
 
-Schrijf een functie `print_binary` waarmee de als argument meegegeven integer tussen 0 en 255 in het binaire talstelsel wordt afgedrukt.
+Schrijf een functie `print_binary` waarmee de als argument meegegeven integer tussen 0 en 255 (inclusief) in het binaire talstelsel wordt afgedrukt.
 
 Hint: om te kijken of het hoogste bit (bit 7; we nummeren van 7 t/m 0) een 0 of 1 is, kun je het getal vergelijken met 128, de hoogste macht in een 8-bit binair getal. 
-Is het getal 128 of groter, dan is het meest significante bit 1, anders is het 0. Zo kan je alle bits afgaan. 
-Door gebruik van een `for`-lus kan je de oplossing efficiënt programmeren.
+Is het getal 128 of groter, dan is het meest significante bit 1, anders is het 0. 
+Als bit 7 de waarde 1 heeft, moet je 128 van het getal aftrekken.
+Vervolgens kun je op vergelijkbare wijze de overige bits, van 6 tot 0, een voor een afgaan. 
+Door gebruik van een `for`-lus kun je de oplossing efficiënt programmeren.
 
-Gebruik deze functie vervolgens de waarden 0 t/m 255 in het binaire talstelsel af te drukken (8 getallen per regel).
+Gebruik deze functie vervolgens om de waarden 0 t/m 255 in het binaire talstelsel af te drukken (8 getallen per regel).
 
 De gewenste uitvoer is:
 ```
