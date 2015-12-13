@@ -9,7 +9,7 @@ Alle onderstaande programma's zijn geschreven in C99 en bij het compileren moete
 ## Perfecte getallen
 Een perfect getal is een getal dat gelijk is aan de som van al zijn eigen delers (behalve zichzelf). 
 Bijvoorbeeld: 28 is (slechts) deelbaar door 14, 7, 4, 2 en 1 en 14 + 7 + 4 + 2 + 1 = 28, dus 28 is een perfect getal. 
-Zie eventueel voor verdere uitleg [https://nl.wikipedia.org/wiki/Perfect_getal](). 
+Zie eventueel voor verdere uitleg [https://nl.wikipedia.org/wiki/Perfect_getal](https://nl.wikipedia.org/wiki/Perfect_getal). 
 Het is nog niet bekend hoeveel perfecte getallen er zijn. 
 Er zijn slechts 5 perfecte getallen die in een variabele van het type `int` passen, namelijk `6`, `28`, `496`, `8128` en `33550336`.
 Er zijn veel meer perfecte getallen bekend maar die zijn allemaal groter van 2^31 (twee tot de macht eenendertig) en die passen dus niet in een variabele van het type `int`.
@@ -106,7 +106,7 @@ Uitwerking: [min5.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/3b7ceb9606991aa6
 
 In standaard C kunnen we een integer in het decimale talstelsel afdrukken door `%d` te gebruiken in een `printf`-functieaanroep. 
 Het is ook mogelijk om met behulp van de standaard `printf`-functie een integer in het hexadecimale talstelsel af te drukken. 
-Zoek zelf uit hoe je dit moet doen op [http://en.cppreference.com/w/c/io/fprintf](). 
+Zoek zelf uit hoe je dit moet doen op [http://en.cppreference.com/w/c/io/fprintf](http://en.cppreference.com/w/c/io/fprintf). 
 Schrijf een C-programma waarmee de waarden 0 t/m 255 in het hexadecimale stelsel worden afgedrukt (16 getallen per regel).
 
 De gewenste uitvoer is:
@@ -201,7 +201,7 @@ In de uitwerking worden de volgende C-features gebruikt: `int`, `if`, `else`, `f
 Uitwerking: [print_binary.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/3b7ceb9606991aa649648f8434c4f0746ea50ee9/extra_oefeningen_2/progs/print_binary.c?at=master).
 
 ##Getallen uitschrijven
-Het Genootschap Onze Taal geeft als richtlijn om getallen tot twintig in lopende tekst als woord te schrijven en niet als getal, zie [https://onzetaal.nl/taaladvies/advies/getallen-in-letters-of-cijfers](). 
+Het Genootschap Onze Taal geeft als richtlijn om getallen tot twintig in lopende tekst als woord te schrijven en niet als getal, zie [https://onzetaal.nl/taaladvies/advies/getallen-in-letters-of-cijfers](https://onzetaal.nl/taaladvies/advies/getallen-in-letters-of-cijfers). 
 Met behulp van de onderstaande functies kun je getallen automatisch omzetten in woorden.
 
 ### Getallen van 1 tot 10 uitschrijven
