@@ -9,7 +9,7 @@ Het is best leerzaam of te kijken of je al deze antwoorden begrijpt.
 
 Een perfect getal is een getal dat gelijk is aan zijn eigen delers (behalve zichzelf). 
 Bijvoorbeeld: 28 is (slechts) deelbaar door 14, 7, 4, 2 en 1 en 14 + 7 + 4 + 2 + 1 = 28, dus 28 is een perfect getal. 
-Zie eventueel voor verdere uitleg [https://nl.wikipedia.org/wiki/Perfect_getal](). 
+Zie eventueel voor verdere uitleg [https://nl.wikipedia.org/wiki/Perfect_getal](https://nl.wikipedia.org/wiki/Perfect_getal). 
 Het is nog niet bekend hoeveel perfecte getallen er zijn. 
 Er zijn slechts 5 perfecte getallen die in een variabele van het type `int` passen, namelijk 6, 28, 496, 8128 en 33550336. 
 Er zijn veel meer perfectie getallen bekend maar die zijn allemaal groter van 2^31 (twee tot de macht eenendertig) en die passen dus niet in een variabele van het type `int`.
@@ -69,7 +69,6 @@ int isPerfect(int getal)
     {
         return 1;
     }
-
     return 0;
 }
 ```
@@ -152,7 +151,7 @@ int isPerfect(int getal)
 ```
 
 ### Antwoord 6
-Dit antwoord is gevonden door de wetten van De Morgan, zie eventueel [https://nl.wikipedia.org/wiki/Wetten_van_De_Morgan](), toe te passen op antwoord 2. 
+Dit antwoord is gevonden door de wetten van De Morgan, zie eventueel [https://nl.wikipedia.org/wiki/Wetten_van_De_Morgan](https://nl.wikipedia.org/wiki/Wetten_van_De_Morgan), toe te passen op antwoord 2. 
 De operator `!` is de booleaanse not-operator.  
 
 ```
@@ -252,7 +251,7 @@ Als deze som 1 is, dan is de parameter getal een perfect getal en als de som 0 o
 Het grote verschil met antwoord 1 is dat bij het gebruik van de operator `+` alle vijf de vergelijkingen altijd zullen worden uitgevoerd. 
 Dit antwoord is dus minder efficiënt dan antwoord 1. 
 Bovendien moeten we de vergelijkingen tussen haakjes worden gezet omdat de `==`-operator een lagere prioriteit heeft dan de `+`-operator. 
-Zie eventueel [http://en.cppreference.com/w/c/language/operator_precedence]().
+Zie eventueel [http://en.cppreference.com/w/c/language/operator_precedence](http://en.cppreference.com/w/c/language/operator_precedence).
 
 ```
 #!C
@@ -268,7 +267,7 @@ Als deze som 4 is, dan is de parameter getal een perfect getal en als de som 5 i
 Het grote verschil met antwoord 7 is dat bij het gebruik van de operator `+` alle vijf de vergelijkingen altijd zullen worden uitgevoerd. 
 Dit antwoord is dus minder efficiënt dan antwoord 7. 
 Bovendien moeten we de vergelijkingen tussen haakjes worden gezet omdat de `!=`-operator een lagere prioriteit heeft dan de `+`-operator. 
-Zie eventueel [http://en.cppreference.com/w/c/language/operator_precedence]().
+Zie eventueel [http://en.cppreference.com/w/c/language/operator_precedence](http://en.cppreference.com/w/c/language/operator_precedence).
 
 ```
 #!C
@@ -306,7 +305,7 @@ Als dit product 0 is, dan is de parameter getal een perfect getal en als het pro
 Het grote verschil met antwoord 7 is dat bij het gebruik van de operator `*` alle vijf de vergelijkingen altijd zullen worden uitgevoerd. 
 Dit antwoord is dus minder efficiënt dan antwoord 7. 
 Bovendien moeten we de vergelijkingen tussen haakjes worden gezet omdat de `!=`-operator een lagere prioriteit heeft dan de `*`-operator. 
-Zie eventueel [http://en.cppreference.com/w/c/language/operator_precedence]().
+Zie eventueel [http://en.cppreference.com/w/c/language/operator_precedence](http://en.cppreference.com/w/c/language/operator_precedence).
 
 ```
 #!C
@@ -331,7 +330,7 @@ int isPerfect(int getal)
 ### Antwoord 16
 Bij dit antwoord maken we gebruik van de `? ... :`-operator. 
 Deze operator wordt de conditionele operator genoemd.
-Zie [http://en.cppreference.com/w/c/language/operator_other#Conditional_operator]() als je deze operator nog niet kent.
+Zie [http://en.cppreference.com/w/c/language/operator_other#Conditional_operator](http://en.cppreference.com/w/c/language/operator_other#Conditional_operator) als je deze operator nog niet kent.
 Dit antwoord is een variant op antwoord 5 waarbij de `if ... else`-instructies vervangen zijn door `? ... :`-operatoren. 
 
 ```
@@ -345,7 +344,7 @@ int isPerfect(int getal)
 ### Antwoord 17
 Bij dit antwoord maken we gebruik van de `? ... :`-operator. 
 Deze operator wordt de conditionele operator genoemd.
-Zie [http://en.cppreference.com/w/c/language/operator_other#Conditional_operator]() als je deze operator nog niet kent.
+Zie [http://en.cppreference.com/w/c/language/operator_other#Conditional_operator](http://en.cppreference.com/w/c/language/operator_other#Conditional_operator) als je deze operator nog niet kent.
 Dit antwoord is een variant op antwoord 9 waarbij de `if ... else`-instructies vervangen zijn door `? ... :`-operatoren. 
 
 ```
