@@ -1,15 +1,15 @@
 # Extra oefeningen 2
 
-Deze pagina bevat extra oefenopgaven met uitwerkingen. Deze oefeningen zijn een vervolg op [extra oefeningen 1](extra_oefeningen_1.md). In deze opgaven wordt niet alleen gebruik gemaakt van onthouden, rekenen, beslissen, herhalen, in- en output, maar ook van functie en array's.
+Deze pagina bevat extra oefenopgaven met uitwerkingen. Deze oefeningen zijn een vervolg op [extra oefeningen 1](extra_oefeningen_1.md). In deze opgaven wordt niet alleen gebruik gemaakt van onthouden, rekenen, beslissen, herhalen, in- en output, maar ook van functies en array's.
 
-Bij elke opdracht staat vermeld welke C-features in de uitwerking wordt gebruikt. Bedenk wel dat er altijd vele oplossingen mogelijk zijn.
+Bij elke opdracht staat vermeld welke C-features in de uitwerking worden gebruikt. Bedenk wel dat er altijd vele oplossingen mogelijk zijn.
 
 Alle onderstaande programma's zijn geschreven in C99 en bij het compileren moeten de volgende opties worden gebruikt: `-std=c99 -pedantic -Wall`. 
 
 ## Perfecte getallen
-Een perfect getal is een getal dat gelijk is aan zijn eigen delers (behalve zichzelf). Bijvoorbeeld: 28 is (slechts) deelbaar door 14, 7, 4, 2 en 1 en 14 + 7 + 4 + 2 + 1 = 28, dus 28 is een perfect getal. Zie eventueel voor verdere uitleg [https://nl.wikipedia.org/wiki/Perfect_getal](). Het is nog niet bekend hoeveel perfecte getallen er zijn. Er zijn slechts 5 perfecte getallen die in een variabele van het type `int` passen, namelijk 6, 28, 496, 8128 en 33550336. Er zijn veel meer perfectie getallen bekend maar die zijn allemaal groter van 2^31 (twee tot de macht eenendertig) en die passen dus niet in een variabele van het type `int`.
+Een perfect getal is een getal dat gelijk is aan de som van al zijn eigen delers (behalve zichzelf). Bijvoorbeeld: 28 is (slechts) deelbaar door 14, 7, 4, 2 en 1 en 14 + 7 + 4 + 2 + 1 = 28, dus 28 is een perfect getal. Zie eventueel voor verdere uitleg [https://nl.wikipedia.org/wiki/Perfect_getal](). Het is nog niet bekend hoeveel perfecte getallen er zijn. Er zijn slechts 5 perfecte getallen die in een variabele van het type `int` passen, namelijk 6, 28, 496, 8128 en  33550336. Er zijn veel meer perfecte getallen bekend maar die zijn allemaal groter van 2^31 (twee tot de macht eenendertig) en die passen dus niet in een variabele van het type `int`.
 
-Schrijf een functie `isPerfect` die bepaald of een getal van het type `int` perfect is. Als dit zo is moet de functie de waarde 1 teruggeven en als dit niet zo is moet de functie de waarde 0 teruggeven. Het is niet nodig om rekenkundig te bepalen of het getal perfect is. Je kunt het als argument meegegeven getal simpel vergelijken met de 5 perfecte getallen die in een variabele van het type `int` passen.
+Schrijf een functie `isPerfect` die bepaalt of een getal van het type `int` perfect is. Als dit zo is moet de functie de waarde 1 teruggeven en als dit niet zo is moet de functie de waarde 0 teruggeven. Het is niet nodig om rekenkundig te bepalen of het getal perfect is. Je kunt het als argument meegegeven getal simpel vergelijken met de 5 perfecte getallen die in een variabele van het type `int` passen.
 
 Gebruik het onderstaande programma om de functie `isPerfect` te testen.
 
@@ -42,9 +42,9 @@ int main(void)
 ```
 In de uitwerking worden de volgende C-features gebruikt: `int`, vergelijken, booleaanse algebra en functie.
 
-Uitwerking: [isPerfect.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/ffc2a5dbeaf9a8f2f3dfa8369643c6482273326b/extra_oefeningen_2/progs/isPerfect.c?at=master).
+Uitwerking: [isPerfect.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/3b7ceb9606991aa649648f8434c4f0746ea50ee9/extra_oefeningen_2/progs/perfect.c?at=master).
 
-Hoewel dit een eenvoudige functie is zijn er toch heel veel mogelijke oplossingen, zie [XX goede antwoorden op een eenvoudige programmeervraag](goede_antwoorden.mk).
+Hoewel dit een eenvoudige functie is zijn er toch heel veel mogelijke oplossingen, zie [21 goede antwoorden op een eenvoudige programmeervraag](goede_antwoorden.mk).
 
 ## Minimum
 
@@ -89,7 +89,7 @@ int main(void)
 
 In de uitwerking worden de volgende C-features gebruikt: `int`, `if`, `else`, `return` en functies.
 
-Uitwerking: [min5.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/ffc2a5dbeaf9a8f2f3dfa8369643c6482273326b/extra_oefeningen_2/progs/min5.c?at=master).
+Uitwerking: [min5.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/3b7ceb9606991aa649648f8434c4f0746ea50ee9/extra_oefeningen_2/progs/min5.c?at=master).
 
 ## Binair afdrukken van een integer
 
@@ -118,13 +118,13 @@ F0 F1 F2 F3 F4 F5 F6 F7 F8 F9 FA FB FC FD FE FF
 
 In de uitwerking worden de volgende C-features gebruikt: `int`, `for` en `printf`.
 
-Uitwerking: [hextabel.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/ffc2a5dbeaf9a8f2f3dfa8369643c6482273326b/extra_oefeningen_2/progs/hextabel.c?at=master).
+Uitwerking: [hextabel.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/3b7ceb9606991aa649648f8434c4f0746ea50ee9/extra_oefeningen_2/progs/hextabel.c?at=master).
 
 Er is echter geen standaard manier om een integer in het binaire talstelsel af te drukken. Bij sommige implementaties van `printf` is dit mogelijk door `%b` te gebruiken maar in standaard C99 is dit niet toegestaan.
 
 Test of het in Code::Blocks mogelijk is om een integer in het binaire talstelsel af te drukken met `printf("%d (decimaal) = %b (binair)", 186, 186);`. 
 
-Uitwerking: [printf_bin.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/ffc2a5dbeaf9a8f2f3dfa8369643c6482273326b/extra_oefeningen_2/progs/printf_bin.c?at=master).
+Uitwerking: [printf_bin.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/3b7ceb9606991aa649648f8434c4f0746ea50ee9/extra_oefeningen_2/progs/printf_bin.c?at=master).
 
 De uitvoer van dit programma is:
 ```
@@ -179,7 +179,7 @@ De gewenste uitvoer is:
 
 In de uitwerking worden de volgende C-features gebruikt: `int`, `if`, `else`, `for`, `printf` en functie.
 
-Uitwerking: [print_binary.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/ffc2a5dbeaf9a8f2f3dfa8369643c6482273326b/extra_oefeningen_2/progs/print_binary.c?at=master).
+Uitwerking: [print_binary.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/3b7ceb9606991aa649648f8434c4f0746ea50ee9/extra_oefeningen_2/progs/print_binary.c?at=master).
 
 ##Getallen uitschrijven
 Het Genootschap Onze Taal geeft als richtlijn om getallen tot twintig in lopende tekst als woord te schrijven en niet als getal, zie [https://onzetaal.nl/taaladvies/advies/getallen-in-letters-of-cijfers](). Met behulp van de onderstaande functies kun je getallen automatisch omzetten in woorden.
@@ -191,7 +191,7 @@ De aanroep `schrijfTot10(8)` moet dus als gevolg hebben dat het woord `acht` op 
 
 In de uitwerking worden de volgende C-features gebruikt: `int`, `switch`, `for`, `printf` en functie.
 
-Uitwerking: [schrijfTot10.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/ffc2a5dbeaf9a8f2f3dfa8369643c6482273326b/extra_oefeningen_2/progs/schrijfTot10.c?at=master).
+Uitwerking: [schrijfTot10.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/3b7ceb9606991aa649648f8434c4f0746ea50ee9/extra_oefeningen_2/progs/schrijfTot10.c?at=master).
 
 ### Getallen van 1 tot 100 uitschrijven
 Schrijf een functie `schrijfTot100` waarmee een als argument meegegeven getal vanaf 0 tot en met 99 als woord wordt uitgeschreven. Test deze functie met alle geldige en enkele ongeldig argumenten.
@@ -202,7 +202,7 @@ Tip: Je kunt slim (2x) gebruik maken van de functie `schrijfTot10` die je eerder
 
 In de uitwerking worden de volgende C-features gebruikt: `int`, `switch`, `for`, `printf` en functies.
 
-Uitwerking: [schrijfTot100.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/ffc2a5dbeaf9a8f2f3dfa8369643c6482273326b/extra_oefeningen_2/progs/schrijfTot100.c?at=master).
+Uitwerking: [schrijfTot100.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/3b7ceb9606991aa649648f8434c4f0746ea50ee9/extra_oefeningen_2/progs/schrijfTot100.c?at=master).
 
 ### Getallen van 1 tot 1000 uitschrijven
 Schrijf een functie `schrijfTot1000` waarmee een als argument meegegeven getal vanaf 0 tot en met 999 als woord wordt uitgeschreven. Test deze functie met alle geldige en enkele ongeldig argumenten.
@@ -213,7 +213,7 @@ Tip: Je kunt slim gebruik maken van de functies `schrijfTot10` en `schrijfTot10`
 
 In de uitwerking worden de volgende C-features gebruikt: `int`, `switch`, `for`, `printf` en functies.
 
-Uitwerking: [schrijfTot1000.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/ffc2a5dbeaf9a8f2f3dfa8369643c6482273326b/extra_oefeningen_2/progs/schrijfTot1000.c?at=master).
+Uitwerking: [schrijfTot1000.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/3b7ceb9606991aa649648f8434c4f0746ea50ee9/extra_oefeningen_2/progs/schrijfTot1000.c?at=master).
 
 
 
