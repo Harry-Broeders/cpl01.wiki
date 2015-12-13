@@ -8,9 +8,9 @@ Deze pagina bevat extra oefenopgaven met uitwerkingen. Om deze opgaven te kunnen
 - herhalen
 - in- en output
 
-Bij elke opdracht staat vermeld welke C-functionaliteit in de uitwerking wordt gebruikt. Bedenk wel dat er altijd vele oplossingen mogelijk zijn. Zelfs voor een kleine opdracht.
+Bij elke opdracht staat vermeld welke C-features in de uitwerking wordt gebruikt. Bedenk wel dat er altijd vele oplossingen mogelijk zijn. Zelfs voor een kleine opdracht.
 
-# Even en oneven
+## Even en oneven
 
 Ontwerp een programma dat de gebruiker vraagt om positieve gehele getallen in te voeren. Dit programma moet net zo lang getallen inlezen totdat het getal 0 wordt ingevoerd. Hierna moet het programma afdrukken hoeveel even en hoeveel oneven getallen door de gebruiker zijn ingevoerd. Als de gebruiker negatieve getallen invoert dan moeten die niet worden meegeteld.
 
@@ -39,7 +39,7 @@ Het aantal even getallen is 1
 Het aantal oneven getallen is 3
 ```
 
-# Kerstboom
+## Kerstboom
 
 Een kerstboom is natuurlijk onmisbaar met Kerstmis. Om het aantal verbruikte kerstbomen te minderen moet je een programma schrijven dat een kerstboom met `+`-tekens afdrukt. De gebruiker voert een getal *n* (4 < *n* < 80) in dat de breedte van de kerstboom voorstelt. Het afdrukken van de kerstboom begint met de top (in het midden) en dijt per afgedrukte regel met twee `+`-tekens uit. De kerstboom moet natuurlijk wel een stam en een 'voet' of standaard hebben. Deze stam en voet moeten met `*`-tekens worden afgedrukt. De afmetingen van de stam en de voet zijn (als je het netjes doet) ook afhankelijk van $n$. Zorg ervoor dat het programma goed omgaat met de invoer $n$ ≤ 4 en $n$ ≥ 80. Aan het einde van het programma moet aan de gebruiker worden gevraagd of het programma herhaald moet worden. Als de gebruiker deze vraag beantwoord met `j` of `J`, dan moet het programma herhaald worden.
 

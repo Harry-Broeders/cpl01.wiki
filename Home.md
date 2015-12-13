@@ -10,6 +10,7 @@ foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedba
 - [Extra oefeningen 1](extra_oefeningen_1.md)
 - [Voorbeelden van functies in C.](functies.md)
 - [Gebruik, op een PC, `double` in plaats van `float`](double.md) 
+- [Extra oefeningen 2](extra_oefeningen_2.md)
 
 ## Toetsing
 - 2015-2016 kwartaal 2:
