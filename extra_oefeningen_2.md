@@ -1,8 +1,11 @@
 # Extra oefeningen 2
 
-Deze pagina bevat extra oefenopgaven met uitwerkingen. Deze oefeningen zijn een vervolg op [extra oefeningen 1](extra_oefeningen_1.md). In deze opgaven wordt niet alleen gebruik gemaakt van onthouden, rekenen, beslissen, herhalen, in- en output, maar ook van functies en array's.
+Deze pagina bevat extra oefenopgaven met uitwerkingen. 
+Deze oefeningen zijn een vervolg op [extra oefeningen 1](extra_oefeningen_1.md). 
+In deze opgaven wordt niet alleen gebruik gemaakt van onthouden, rekenen, beslissen, herhalen, in- en output, maar ook van functies en array's.
 
-Bij elke opdracht staat vermeld welke C-features in de uitwerking worden gebruikt. Bedenk wel dat er altijd vele oplossingen mogelijk zijn.
+Bij elke opdracht staat vermeld welke C-features in de uitwerking worden gebruikt. 
+Bedenk wel dat er altijd vele oplossingen mogelijk zijn.
 
 Alle onderstaande programma's zijn geschreven in C99 en bij het compileren moeten de volgende opties worden gebruikt: `-std=c99 -pedantic -Wall`. 
 
@@ -50,7 +53,7 @@ int main(void)
 ```
 In de uitwerking worden de volgende C-features gebruikt: `int`, vergelijken, booleaanse algebra en functie.
 
-Uitwerking: [isPerfect.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/31a66d8f66678bb0db79f41155952e2239cd27a4/extra_oefeningen_2/progs/perfect.c?at=master).
+Uitwerking: [isPerfect.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/21bb778913f197417fff700caa6f9a774fd2161d/extra_oefeningen_2/progs/perfect.c?at=master).
 
 Hoewel dit een eenvoudige functie is zijn er toch heel veel mogelijke oplossingen, zie [21 goede antwoorden op een eenvoudige programmeervraag](goede_antwoorden.md).
 
@@ -62,7 +65,8 @@ Schrijf en implementeer een functie genaamd `min2`, die het minimum teruggeeft v
 
 Schrijf en implementeer een functie genaamd `min5`, die het minimum teruggeeft  van vijf gehele getallen. 
 Natuurlijk kan er een functie worden geschreven die via meerdere vergelijkingen het minimum van vijf getallen bepaalt maar dat is niet nodig. 
-Je kunt het minimum van meerdere getallen namelijk óók bepalen met behulp van de `min2`-functie. Zo kun je bijvoorbeeld het minimum van drie getallen bepalen door aan één van de parameters van `min2` het minimum van twee getallen door te geven! De `min2`-functie wordt dus gebruikt als argument in een (andere) `min2`-functie.
+Je kunt het minimum van meerdere getallen namelijk óók bepalen met behulp van de `min2`-functie. 
+Zo kun je bijvoorbeeld het minimum van drie getallen bepalen door aan één van de parameters van `min2` het minimum van twee getallen door te geven! De `min2`-functie wordt dus gebruikt als argument in een (andere) `min2`-functie.
 Implementeer een `min5`-functie die alleen maar `min2`-functies gebruikt.
 
 Gebruik het onderstaande programma om de functie `min5` te testen.
@@ -100,7 +104,7 @@ int main(void)
 
 In de uitwerking worden de volgende C-features gebruikt: `int`, `if`, `else`, `return` en functies.
 
-Uitwerking: [min5.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/3b7ceb9606991aa649648f8434c4f0746ea50ee9/extra_oefeningen_2/progs/min5.c?at=master).
+Uitwerking: [min5.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/21bb778913f197417fff700caa6f9a774fd2161d/extra_oefeningen_2/progs/min5.c?at=master).
 
 ## Binair afdrukken van een integer
 
@@ -132,14 +136,14 @@ F0 F1 F2 F3 F4 F5 F6 F7 F8 F9 FA FB FC FD FE FF
 
 In de uitwerking worden de volgende C-features gebruikt: `int`, `for` en `printf`.
 
-Uitwerking: [hextabel.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/3b7ceb9606991aa649648f8434c4f0746ea50ee9/extra_oefeningen_2/progs/hextabel.c?at=master).
+Uitwerking: [hextabel.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/21bb778913f197417fff700caa6f9a774fd2161d/extra_oefeningen_2/progs/hextabel.c?at=master).
 
 Er is echter geen standaard manier om een integer in het binaire talstelsel af te drukken. 
 Bij sommige implementaties van `printf` is dit mogelijk door `%b` te gebruiken maar in standaard C99 is dit niet toegestaan.
 
 Test of het in Code::Blocks mogelijk is om een integer in het binaire talstelsel af te drukken met `printf("%d (decimaal) = %b (binair)", 189, 189);`. 
 
-Uitwerking: [printf_bin.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/3b7ceb9606991aa649648f8434c4f0746ea50ee9/extra_oefeningen_2/progs/printf_bin.c?at=master).
+Uitwerking: [printf_bin.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/21bb778913f197417fff700caa6f9a774fd2161d/extra_oefeningen_2/progs/printf_bin.c?at=master).
 
 De uitvoer van dit programma is:
 ```
@@ -198,7 +202,7 @@ De gewenste uitvoer is:
 
 In de uitwerking worden de volgende C-features gebruikt: `int`, `if`, `else`, `for`, `printf` en functie.
 
-Uitwerking: [print_binary.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/3b7ceb9606991aa649648f8434c4f0746ea50ee9/extra_oefeningen_2/progs/print_binary.c?at=master).
+Uitwerking: [print_binary.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/21bb778913f197417fff700caa6f9a774fd2161d/extra_oefeningen_2/progs/print_binary.c?at=master).
 
 ##Getallen uitschrijven
 Het Genootschap Onze Taal geeft als richtlijn om getallen tot twintig in lopende tekst als woord te schrijven en niet als getal, zie [https://onzetaal.nl/taaladvies/advies/getallen-in-letters-of-cijfers](https://onzetaal.nl/taaladvies/advies/getallen-in-letters-of-cijfers). 
@@ -212,7 +216,7 @@ De aanroep `schrijfTot10(8)` moet dus als gevolg hebben dat het woord `acht` op 
 
 In de uitwerking worden de volgende C-features gebruikt: `int`, `switch`, `for`, `printf` en functie.
 
-Uitwerking: [schrijfTot10.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/3b7ceb9606991aa649648f8434c4f0746ea50ee9/extra_oefeningen_2/progs/schrijfTot10.c?at=master).
+Uitwerking: [schrijfTot10.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/21bb778913f197417fff700caa6f9a774fd2161d/extra_oefeningen_2/progs/schrijfTot10.c?at=master).
 
 ### Getallen van 1 tot 100 uitschrijven
 Schrijf een functie `schrijfTot100` waarmee een als argument meegegeven getal vanaf 0 tot en met 99 als woord wordt uitgeschreven. 
@@ -226,7 +230,7 @@ De tientallen voor een getal kleiner dan 100 kun je vinden met de formule `getal
 
 In de uitwerking worden de volgende C-features gebruikt: `int`, `switch`, `for`, `printf` en functies.
 
-Uitwerking: [schrijfTot100.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/3b7ceb9606991aa649648f8434c4f0746ea50ee9/extra_oefeningen_2/progs/schrijfTot100.c?at=master).
+Uitwerking: [schrijfTot100.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/21bb778913f197417fff700caa6f9a774fd2161d/extra_oefeningen_2/progs/schrijfTot100.c?at=master).
 
 ### Getallen van 1 tot 1000 uitschrijven
 Schrijf een functie `schrijfTot1000` waarmee een als argument meegegeven getal vanaf 0 tot en met 999 als woord wordt uitgeschreven. 
@@ -238,7 +242,475 @@ Tip: Je kunt slim gebruik maken van de functies `schrijfTot10` en `schrijfTot10`
 
 In de uitwerking worden de volgende C-features gebruikt: `int`, `switch`, `for`, `printf` en functies.
 
-Uitwerking: [schrijfTot1000.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/3b7ceb9606991aa649648f8434c4f0746ea50ee9/extra_oefeningen_2/progs/schrijfTot1000.c?at=master).
+Uitwerking: [schrijfTot1000.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/21bb778913f197417fff700caa6f9a774fd2161d/extra_oefeningen_2/progs/schrijfTot1000.c?at=master).
+
+## abc-formule
+De [abc-formule](http://www.wiskundeonline.nl/lessen/kw_abc_formule.htm) wordt, zoals je weet, gebruikt voor het oplossen van kwadratische vergelijkingen. 
+Schrijf een C-functie genaamd `abc` die de reële wortels van de vergelijking ax^2+bx+c=0 bepaald. 
+De functie moet het aantal wortels (0, 1 of 2) als returnwaarde teruggeven. 
+De waarden van a, b en c moeten via call by value aan de functie worden doorgegeven en de waarden van de wortels moeten, als ze er zijn, via call by reference worden teruggegeven.
+
+Gebruik het onderstaande programma om de functie `abc` te testen.
+
+```
+#!C
+int main(void)
+{
+    double w1, w2;
+    if (
+        abc(2, 5, -7, &w1, &w2) != 2 && w1 - -3.5 > 10e-9 && w2 - 1 > 10e-9 ||
+        abc(9, 30, 25, &w1, &w2) != 1 && w1 - -5/3 > 10e-9 ||
+        abc(9, -15, 25, &w1, &w2) != 0
+    )
+    {
+        printf("Test NIET geslaagd!\n");
+    }
+    else
+    {
+        printf("Test geslaagd\n");
+    }
+    return 0;
+}
+```
+
+In de uitwerking worden de volgende C-features gebruikt: `int`, `double`, `if`, `else`, `return`, call by value en call by reference.
+
+Uitwerking: [abc.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/21bb778913f197417fff700caa6f9a774fd2161d/extra_oefeningen_2/progs/abc.c?at=master).
+
+## Omdraaien
+
+Schrijf een functie `reverse` waarmee de inhoud van een rij gehele getallen omgedraaid kan worden. 
+Als de rij de getallen 0, 1, 2 en 3 bevat dan moet de rij na afloop van de functie de getallen 3, 2, 1 en 0 bevatten.
+
+Gebruik het onderstaande programma om de functie `reverse` te testen.
+
+```
+#!C
+int main(void)
+{
+    int a[] = {1, 2, 3, 4};
+    reverse(a, sizeof a / sizeof a[0]);
+    if (a[0] != 4 || a[1] != 3 || a[2] != 2 || a[3] != 1)
+    {
+        printf("Test1 NIET geslaagd!\n");
+    }
+    else
+    {
+        reverse(a, 1);
+        if (a[0] != 4 || a[1] != 3 || a[2] != 2 || a[3] != 1)
+        {
+            printf("Test2 NIET geslaagd!\n");
+        }
+        else
+        {
+            reverse(a, 3);
+            if (a[0] != 2 || a[1] != 3 || a[2] != 4 || a[3] != 1)
+            {
+                printf("Test3 NIET geslaagd!\n");
+            }
+            else
+            {
+                printf("Alle testen geslaagd.\n");
+            }
+        }
+    }
+    return 0;
+}
+```
+
+In de uitwerking worden de volgende C-features gebruikt: `int`, array, `while`, `return`, call by value en call by reference.
+
+Uitwerking: [reverse1.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/21bb778913f197417fff700caa6f9a774fd2161d/extra_oefeningen_2/progs/reverse1.c?at=master).
+
+Door gebruik te maken van de incremenet en de decrement operatoren kan de bovenstaande oplossing worden verkort: [reverse2.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/21bb778913f197417fff700caa6f9a774fd2161d/extra_oefeningen_2/progs/reverse2.c?at=master).
+
+Door gebruik te maken van de parameter `n` is nog slecht 1 variabele nodig:
+[reverse3.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/21bb778913f197417fff700caa6f9a774fd2161d/extra_oefeningen_2/progs/reverse3.c?at=master).
+
+Het is zelf mogelijk om een oplossing te bedenken die helemaal geen lokale variabelen gebruikt: [reverse4.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/21bb778913f197417fff700caa6f9a774fd2161d/extra_oefeningen_2/progs/reverse4.c?at=master). 
+In deze oplossing wordt gebruik gemaakt van het feit dat de naam van een array (in dit geval de parameter `a`) hetzelfde is als een pointer naar het eerste element van de array (`&a[0]`). 
+Bovendien wordt gebruik gemaakt van pointer arithmetic: `a + n` is hetzelfde als `&a[n]`.
+
+Let op! De laatste twee oplossingen zijn erg getruct. 
+Je schrijft een programma niet alleen om de computer te vertellen wat hij moet doen, maar ook om de programmeurs die het programma later moeten aanpassen, uitbreiden of hergebruiken te vertellen hoe je programma werkt. 
+De eerste twee oplossingen zijn dus *veel beter* dan de laatste twee!
+
+## Onvoldoendes
+Schrijf een functie `aantal_onvoldoendes` waarmee het aantal onvoldoendes in een array met toetsresultaten kan worden berekend. 
+Een toetsresultaat is een floatingpoint getal (`double`) met 1 cijfer achter de decimale punt. 
+Het maximale toetsresultaat is 10.0 en het minimale toetsresultaat is 1.0. 
+Een toetsresultaat lager dan 5.5 telt als een onvoldoende. 
+Een toetsresultaat hoger dan of gelijk aan 5.5 telt als voldoende. 
+De array en het aantal toetsresultaten in de array moeten via parameters aan de functie worden doorgeven. 
+Het aantal onvoldoendes moet via een return statement worden teruggeven.
+
+Gebruik het onderstaande programma om de functie `aantal_onvoldoendes` te testen.
+
+```
+#!C
+int main(void)
+{
+    double test_resultaten[] = {1.4, 6.4, 5.5, 9.4, 5.4, 7.8};
+
+    if (
+        aantal_onvoldoendes(test_resultaten, 6) == 2 &&
+        aantal_onvoldoendes(test_resultaten, 2) == 1 &&
+        aantal_onvoldoendes(test_resultaten, 1) == 1 &&
+        aantal_onvoldoendes(test_resultaten, 0) == 0
+    )
+    {
+        printf("Test geslaagd.\n");
+    }
+    else
+    {
+        printf("Test NIET geslaagd!\n");
+    }
+    return 0;
+}
+```
+
+In de uitwerking worden de volgende C-features gebruikt: `int`, `double`, array, `for`, `if`, `return` en functie.
+
+Uitwerking: [aantal_onvoldoendes.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/21bb778913f197417fff700caa6f9a774fd2161d/extra_oefeningen_2/progs/aantal_onvoldoendes.c?at=master).
+
+## Uniek
+Schrijf een functie `int uniek(int a[], int aantal_a)` die alle getallen die meer dan één keer in de array `a` voorkomen verwijderd uit deze array. De parameter `aantal_a` bevat het aantal elementen in de array `a`. De functie moet het aantal unieke getallen in array `a` teruggeven als return waarde.
+
+Gebruik het onderstaande programma om de functie `uniek` te testen.
+
+```
+#!C
+int main(void)
+{
+    int rij1[] = { 23, 3, 56, 3, 23, 5, 12, 6, 3, 18, 7, 10, 56, 11 };
+    int rij2[] = { 3, 3, 3, 3 };
+    int aantal_uniek = uniek(rij1, sizeof rij1 / sizeof rij1[0]);
+    for (int i = 0; i < aantal_uniek; i++)
+    {
+        printf("%d ", rij1[i]);
+    }
+    printf("\n");
+    aantal_uniek = uniek(rij2, sizeof rij2 / sizeof rij2[0]);
+    for (int i = 0; i < aantal_uniek; i++)
+    {
+        printf("%d ", rij2[i]);
+    }
+    printf("\n");
+
+    // flauw maar moet wel werken
+    aantal_uniek = uniek(rij2, 0);
+    for (int i = 0; i < aantal_uniek; i++)
+    {
+        printf("%d ", rij2[i]);
+    }
+    printf("\n");
+
+    return 0;
+}
+```
+
+De gewenste uitvoer van het bovenstaande programma is:
+
+```
+#!None
+23 3 56 5 12 6 18 7 10 11
+3
 
 
+```
 
+In de uitwerking worden de volgende C-features gebruikt: `int`, array, `for`,  `break`, `if`, `return` en functie.
+
+Uitwerking: [uniek.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/21bb778913f197417fff700caa6f9a774fd2161d/extra_oefeningen_2/progs/uniek.c?at=master).
+
+## 8 bits binair naar integer
+Schrijf een functie `bin2dec` waarmee een 8 bits unsigned getal in binaire notatie omgezet kan worden naar een getal in decimale notatie. 
+Het getal in binaire notatie is opgeslagen in een array van 8 integers. 
+Elk element in de array is gevuld met een het getal 0 of met het getal 1. 
+Het most significant bit (MSB) is opgeslagen in het element met de index 0.
+
+Gebruik het onderstaande programma om de functie `bin2dec` te testen.
+
+```
+#!C
+int main(void)
+{
+    int b1[8] = {0, 0, 0, 0, 1, 0, 1, 1};
+    int b2[8] = {1, 0, 1, 1, 1, 1, 0, 1};
+    if (bin2dec(b1) == 11)
+    {
+        printf("Test 1 is geslaagd.\n");
+    }
+    else
+    {
+        printf("Test 1 is NIET geslaagd!\n");
+    }
+    if (bin2dec(b2) == 189)
+    {
+        printf("Test 2 is geslaagd.\n");
+    }
+    else
+    {
+        printf("Test 2 is NIET geslaagd!\n");
+    }
+    return 0;
+}
+```
+
+In de uitwerking worden de volgende C-features gebruikt: `int`, array, `for`, `return` en functie.
+
+Uitwerking: [bin2dec.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/21bb778913f197417fff700caa6f9a774fd2161d/extra_oefeningen_2/progs/bin2dec.c?at=master).
+
+## Magisch vierkant
+Een magisch vierkant van de orde 8 is een vierkant raster van 8 bij 8 hokjes waarin de getallen 1 t/m 64 zodanig zijn ingevuld dat de som van elke kolom, de som van elke rij en de som van elk van de 2 diagonalen 260 is. 
+Zie eventueel [https://nl.wikipedia.org/wiki/Magisch_vierkant](https://nl.wikipedia.org/wiki/Magisch_vierkant).
+
+Een programmeur heeft vijf functiedeclaraties geschreven die moeten helpen om te bepalen of een vierkant van 8 x 8 magisch is.
+
+```
+#!C
+int checkGetallen(int vierkant[8][8]);
+int checkSomRijen(int vierkant[8][8]);
+int checkSomKolommen(int vierkant[8][8]);
+int checkSomDiagonalen(int vierkant[8][8]);
+int isMagisch(int vierkant[8][8]);
+```
+
+De functie `checkGetallen` geeft 1 terug als de getallen 1 t/m 64 allemaal exact 1x voorkomen in de parameter `vierkant`. 
+Als dit niet zo is, dan geeft de functie `checkGetallen` 0 terug. 
+De functie `checkSomRijen` geeft 1 terug als de som van elke rij van de parameter `vierkant` 260 is. 
+Als dit niet zo is, dan geeft de functie `checkSomRijen` 0 terug. 
+De functie `checkSomKolommen` geeft 1 terug als de som van elke kolom van de parameter `vierkant` 260 is. 
+Als dit niet zo is, dan geeft de functie `checkSomKolommen` 0 terug. 
+De functie `checkSomDiagonalen` geeft 1 terug als de som van elk van de twee diagonalen van de parameter `vierkant` 260 is. 
+Als dit niet zo is, dan geeft de functie `checkSomDiagonalen` 0 terug.
+
+De functie `isMagisch` geeft 1 terug als de parameter `vierkant` een magisch vierkant is. 
+Als dit  niet zo is, dan geeft de functie `isMagisch` 0 terug.
+Deze functie maakt gebruik van de functies: `checkGetallen`, `checkSomRijen`, `checkSomKolommen` en `checkSomDiagonalen`.
+
+Schrijf de implementatie (de definitie) van de vijf functies met de bovenstaande functiedeclaratie en werking.
+
+Gebruik het onderstaande programma om de functie `isMagisch` te testen.
+
+```
+#!C
+int main(void)
+{
+    int test1[8][8] =
+    {
+        { 8, 58, 59,  5,  4, 62, 63,  1},
+        {49, 15, 14, 52, 53, 11, 10, 56},
+        {41, 23, 22, 44, 45, 19, 18, 48},
+        {32, 34, 35, 29, 28, 38, 39, 25},
+        {40, 26, 27, 37, 36, 30, 31, 33},
+        {17, 47, 46, 20, 21, 43, 42, 24},
+        { 9, 55, 54, 12, 13, 51, 50, 16},
+        {64,  2,  3, 61, 60,  6,  7, 57}
+    };
+
+    int test2[8][8] =
+    {
+        { 8, 58, 59,  5,  4, 62, 63,  1},
+        {49, 15, 14, 52, 53, 11, 10, 56},
+        {41, 23, 22, 44, 45, 19, 18, 48},
+        {32, 34, 35, 29, 28, 38, 39, 25},
+        {40, 26, 27, 37, 36, 30, 31, 33},
+        {17, 47, 46, 20, 21, 43, 42, 24},
+        { 9, 55, 54, 12, 13, 51, 50, 16},
+        {63,  2,  3, 61, 60,  6,  7, 57}
+    };
+
+    if (isMagisch(test1) == 1 && isMagisch(test2) == 0)
+    {
+        printf("Test geslaagd.");
+    }
+    else
+    {
+        printf("Test NIET geslaagd!");
+    }
+
+    return 0;
+}
+```
+
+In de uitwerking worden de volgende C-features gebruikt: `int`, 2-dimensionale array, `for`, `if`, `return` en functies.
+
+Uitwerking: [magisch_vierkant.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/21bb778913f197417fff700caa6f9a774fd2161d/extra_oefeningen_2/progs/magisch_vierkant.c?at=master).
+
+## Vervang spaties door underscores
+Schrijf een functie genaamd `underscore` die in als argument meegegeven C-string alle spaties (` `) vervangen door een laag streepje (`_`).
+
+Gebruik het onderstaande programma om de functie `underscore` te testen.
+
+```
+#!C
+int main(void)
+{
+	char string[] = "Wat is hier aan de hand?";
+	underscore(string);
+	printf("%s\n", string);
+    return 0;
+}
+```
+ 
+De uitvoer van het bovenstaande programma moet dus zijn:
+```
+#!None
+Wat_is_hier_aan_de_hand?
+```
+
+Tip: een C-string wordt altijd afgesloten met een NUL karakter (`\0`).
+
+In de uitwerking worden de volgende C-features gebruikt: `int`, C-string, `for`, `if`, `return` en functie.
+
+Uitwerking: [underscore.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/21bb778913f197417fff700caa6f9a774fd2161d/extra_oefeningen_2/progs/underscore.c?at=master).
+
+## Spiegelwoord
+Schrijf een functie genaamd `is_spiegelwoord` die bepaalt of een C-string een spiegelwoord is. 
+Wij definiëren een spiegelwoord als een woord dat alleen uit kleine letters bestaat en dat van links naar rechts gelezen hetzelfde is als van rechts naar links gelezen. 
+Voorbeelden van spiegelwoorden in de Nederlandse taal zijn lepel, droomoord, negen, lol, soos en meetsysteem. 
+Voorbeelden van woorden die geen spiegelwoorden zijn: Lol (omdat er een hoofletter in voorkomt) en 73neen37 (omdat er cijfers in voorkomen). 
+Het prototype van de functie is als volgt:
+
+```
+#!C
+int is_spiegelwoord(char woord[]);
+```
+
+De functie moet de waarde 1 teruggeven als de meegegeven C-string een spiegelwoord is en moet de waarde 0 teruggeven als de meegegeven C-string geen spiegelwoord is.
+
+Tip 1: Je kunt de functie `strlen` die gedeclareerd is in `string.h` gebruiken om het aantal karakters van het als argument meegegeven woord te vinden. 
+
+Tip 2: Je kunt de functie `islower` die gedeclareerd is in `ctype.h` gebruiken om te controleren of een karakter een kleine letter is. 
+
+Tip 3: Je hoeft niet te controleren of het woord voorkomt in de Nederlandse taal. 
+Het woord acjsheehsjca is dus een spiegelwoord. 
+
+Gebruik het onderstaande programma om de functie `is_spiegelwoord` te testen.
+
+```
+#!C
+int main(void)
+{
+    if (
+        is_spiegelwoord("meetsysteem")
+        && is_spiegelwoord("soos")
+        && !is_spiegelwoord("Lol")
+        && !is_spiegelwoord("73neen37")
+    )
+    {
+        printf("Test geslaagd.\n");
+    }
+    else
+    {
+        printf("Test NIET geslaagd!\n");
+    }
+    return 0;
+}
+```
+
+In de uitwerking worden de volgende C-features gebruikt: `int`, C-string, `while`, `if`, `else`, `return`, `strlen`, `islower` en functie.
+
+Uitwerking: [is_spiegelwoord.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/21bb778913f197417fff700caa6f9a774fd2161d/extra_oefeningen_2/progs/is_spiegelwoord.c?at=master).
+
+## CamelCase
+Sommige C programmeurs schrijven een variabelenaam die bestaat uit meerdere woorden als volgt: `dit_is_een_voorbeeld`. 
+De verschillende woorden waaruit de variabelenaam bestaat worden gescheiden door een laag streepje (het `_`-teken). 
+Ander programmeurs schrijven een variabelenaam die bestaat uit meerdere woorden als volgt: `ditIsEenVoorbeeld`. 
+De scheiding tussen de verschillende woorden wordt in dit geval met hoofdletters aangegeven. 
+Deze laatste methode wordt 'CamelCase' genoemd.
+
+Schrijf een functie genaamd `toCamelCase` die een variabelenaam is opgeslagen waarin de verschillende woorden met lage steepjes zijn gescheiden omzet naar de overeenkomstige variabelenaam in CamelCase. 
+De variabelenaam is opgeslagen in een C-string.
+
+Tip: Je kunt de functie `toupper` die gedeclareerd is in `ctype.h` gebruiken om een kleine letter om te zetten naar een hoofdletter. 
+
+Gebruik het onderstaande programma om de functie `toCamelCase` te testen.
+
+```
+#!C
+int main(void)
+{
+    char voorbeeld1[] = "dit_is_een_voorbeeld";
+    char voorbeeld2[] = "en_dit_ook";
+    char voorbeeld3[] = "all_4_one";
+    char voorbeeld4[] = "laatste_";
+    char voorbeeld5[] = "_eerste";
+    toCamelCase(voorbeeld1);
+    toCamelCase(voorbeeld2);
+    toCamelCase(voorbeeld3);
+    toCamelCase(voorbeeld4);
+    toCamelCase(voorbeeld5);
+    printf("%s %s %s %s %s\n", voorbeeld1, voorbeeld2, voorbeeld3, voorbeeld4, voorbeeld5);
+    return 0;
+}
+```
+
+De verwachte uitvoer van bovenstaand programma is:
+```
+#!None
+ditIsEenVoorbeeld enDitOok all4One laatste Eerste
+```
+
+In de uitwerking worden de volgende C-features gebruikt: `int`, C-string, `while`, `if`, `else`, `return`, `toupper` en functie.
+
+Uitwerking: [camel_case.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/21bb778913f197417fff700caa6f9a774fd2161d/extra_oefeningen_2/progs/camel_case.c?at=master).
+
+## Efficiëntere uniek
+De bovenstaande funtie `uniek` is niet erg efficiënt omdat voor elk getal in de array, de hele array van voren af aan doorlopen moet worden (tot aan het betreffende getal) om te bepalen of dit getal uniek is.
+Het is efficiënter om de array eerst te sorteren en daarna de dubbele getallen (die dan allemaal achter elkaar staan) te verwijderen.
+
+Geen een implementatie van de functie `uniek` die werkt volgens het hierboven beschreven principe.
+Maak gebruik van de standaard functie `qsort`. Zie [http://en.cppreference.com/w/c/algorithm/qsort](http://en.cppreference.com/w/c/algorithm/qsort).
+De functie `qsort` is enigszins gecompliceerd zodat deze functie met verschillende datatypen gebruikt kan worden. Er wordt gebruik gemaakt van zogenoemde `void`-pointers. Zo'n pointer kan naar elk gewenst type wijzen, maar voordat de waarde waar de pointer naar wijst gelezen kan worden, moet de pointer eerst naar het juiste type gecast worden. 
+
+De vierde parameter van `qsort` is een pointer naar een functie met als prototype: `int comp(const void *a, const void *b)`. Deze functie bepaald hoe de gegevens gesorteerd worden. Het keyword `const` betekent dat de pointer alleen gebruikt mag worden om een waarde uit het geheugen te lezen (en niet om te schrijven).
+
+Maak gebruik van het voorbeeld dat is gegeven op [http://en.cppreference.com/w/c/algorithm/qsort](http://en.cppreference.com/w/c/algorithm/qsort)! 
+
+Gebruik het onderstaande programma om de functie `uniek` te testen.
+
+```
+#!C
+int main(void)
+{
+    int rij1[] = { 23, 3, 56, 3, 23, 5, 12, 6, 3, 18, 7, 10, 56, 11 };
+    int rij2[] = { 3, 3, 3, 3 };
+    int aantal_uniek = uniek(rij1, sizeof rij1 / sizeof rij1[0]);
+    for (int i = 0; i < aantal_uniek; i++)
+    {
+        printf("%d ", rij1[i]);
+    }
+    printf("\n");
+    aantal_uniek = uniek(rij2, sizeof rij2 / sizeof rij2[0]);
+    for (int i = 0; i < aantal_uniek; i++)
+    {
+        printf("%d ", rij2[i]);
+    }
+    printf("\n");
+
+    // flauw maar moet wel werken
+    aantal_uniek = uniek(rij2, 0);
+    for (int i = 0; i < aantal_uniek; i++)
+    {
+        printf("%d ", rij2[i]);
+    }
+    printf("\n");
+
+    return 0;
+}
+```
+
+De gewenste uitvoer van het bovenstaande programma is:
+
+```
+#!None
+3 5 6 7 10 11 12 18 23 56
+3
+
+```
+
+In de uitwerking worden de volgende C-features gebruikt: `int`, array, `for`,  `if`, `qsort`, `sizeof`, `return` en functie.
+
+Uitwerking: [uniek_met_sort.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/21bb778913f197417fff700caa6f9a774fd2161d/extra_oefeningen_2/progs/uniek_met_sort.c?at=master).
