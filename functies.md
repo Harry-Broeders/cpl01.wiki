@@ -2,7 +2,7 @@
 
 Op deze pagina vind je diverse C functies. Steeds een stapje moeilijker (en nuttiger).
 
-## sla2RegelsOver
+## [sla2RegelsOver](https://bitbucket.org/HR_ELEKTRO/cpl01/src/21bb778913f197417fff700caa6f9a774fd2161d/functies/progs/sla2RegelsOver.c?at=master)
 
 `sla2RegelsOver` is een eenvoudige functie zonder parameters en zonder returnwaarde. Zoals de naam al zegt slaat deze functie 2 regels over in de uitvoer.
 
@@ -27,7 +27,7 @@ int main(void)
 }
 ```
 
-##slaRegelsOver
+## [slaRegelsOver](https://bitbucket.org/HR_ELEKTRO/cpl01/src/21bb778913f197417fff700caa6f9a774fd2161d/functies/progs/slaRegelsOver.c?at=master)
 
 `slaRegelsOver` is een eenvoudige functie met 1 parameter en zonder returnwaarde. Deze functie slaat een aantal (dat je als argument meegeeft) regels over.
 
@@ -54,7 +54,7 @@ void slaRegelsOver(int n)
     }
 }
 ```
-## leesWaardeTussen
+## [leesWaardeTussen](https://bitbucket.org/HR_ELEKTRO/cpl01/src/21bb778913f197417fff700caa6f9a774fd2161d/functies/progs/leesWaardeTussen.c?at=master)
 
 `leesWaardeTussen` is een functie met 3 parameters en een returnwaarde. Deze functie kan gebruikt worden om een waarde in te lezen waarbij gecontrolleerd wordt of deze waarde tussen bepaalde grenzen ligt.
 

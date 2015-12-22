@@ -24,7 +24,7 @@ Je kunt het als argument meegegeven getal simpel vergelijken met de 5 perfecte g
 Bij onderstaande antwoorden gebruiken we vergelijkingsoperatoren zoals `==` en `!=` die in C de waarde 0 teruggeven (als de vergelijking *onwaar* oftewel *false* oplevert) of 1 (als de vergelijking *waar* oftewel *true* oplevert). 
 We maken ook gebruik van het feit dat de booleaanse operatoren `||` (or), `&&` (and) en `!` (not) 0 (false) of 1 (true) teruggeven.
 
-### Antwoord 1
+### [Antwoord 1](https://bitbucket.org/HR_ELEKTRO/cpl01/src/21bb778913f197417fff700caa6f9a774fd2161d/extra_oefeningen_2/progs/perfect.c?at=master)
 Dit is waarschijnlijk het meest eenvoudige antwoord. 
 De operator `||` geeft (meteen) true terug als de eerste operand de waarde true heeft. 
 Dus als de vergelijking `getal == 6` true oplevert dan worden de overige vergelijkingen niet meer uitgevoerd maar wordt meteen een 1 geretourneerd.
@@ -37,7 +37,7 @@ int isPerfect(int getal)
 }
 ``` 
 
-### Antwoord 2
+### [Antwoord 2](https://bitbucket.org/HR_ELEKTRO/cpl01/src/21bb778913f197417fff700caa6f9a774fd2161d/extra_oefeningen_2/progs/perfect2.c?at=master)
 Bij dit antwoord wordt de waarde 0 of 1 expliciet geretourneerd. 
 Dit is niet nodig (zoals je in antwoord 1 al hebt gezien), maar wordt door beginnende programmeurs toch vaak gedaan.
 
@@ -56,7 +56,7 @@ int isPerfect(int getal)
 }
 ``` 
 
-### Antwoord 3
+### [Antwoord 3](https://bitbucket.org/HR_ELEKTRO/cpl01/src/21bb778913f197417fff700caa6f9a774fd2161d/extra_oefeningen_2/progs/perfect3.c?at=master)
 Dit antwoord is bijna hetzelfde als antwoord 2. 
 Er wordt in dit antwoord gebruik gemaakt van een `if` in plaats van een `if ... else`.
 Omdat de code in de `if` een `return`-statement bevat maakt dat in dit geval niet uit. 
@@ -73,7 +73,7 @@ int isPerfect(int getal)
 }
 ```
 
-### Antwoord 4
+### [Antwoord 4](https://bitbucket.org/HR_ELEKTRO/cpl01/src/21bb778913f197417fff700caa6f9a774fd2161d/extra_oefeningen_2/progs/perfect4.c?at=master)
 Bij dit antwoord wordt het gedrag van `||`-operator helemaal uitgeschreven met `if`-instructies.
 
 ```
@@ -104,7 +104,7 @@ int isPerfect(int getal)
 }
 ```
 
-### Antwoord 5
+### [Antwoord 5](https://bitbucket.org/HR_ELEKTRO/cpl01/src/21bb778913f197417fff700caa6f9a774fd2161d/extra_oefeningen_2/progs/perfect5.c?at=master)
 Bij dit antwoord wordt het gedrag van `||`-operator helemaal uitgeschreven met `if ... else`-instructies.  
 
 ```
@@ -150,7 +150,7 @@ int isPerfect(int getal)
 }
 ```
 
-### Antwoord 6
+### [Antwoord 6](https://bitbucket.org/HR_ELEKTRO/cpl01/src/21bb778913f197417fff700caa6f9a774fd2161d/extra_oefeningen_2/progs/perfect6.c?at=master)
 Dit antwoord is gevonden door de wetten van De Morgan, zie eventueel [https://nl.wikipedia.org/wiki/Wetten_van_De_Morgan](https://nl.wikipedia.org/wiki/Wetten_van_De_Morgan), toe te passen op antwoord 2. 
 De operator `!` is de booleaanse not-operator.  
 
@@ -162,7 +162,7 @@ int isPerfect(int getal)
 }
 ```
 
-### Antwoord 7
+### [Antwoord 7](https://bitbucket.org/HR_ELEKTRO/cpl01/src/21bb778913f197417fff700caa6f9a774fd2161d/extra_oefeningen_2/progs/perfect7.c?at=master)
 Dit antwoord is gevonden door in antwoord 6 te verwerken dat `!(a == b)` hetzelfde is als `a != b`.
 ```
 #!C
@@ -172,7 +172,7 @@ int isPerfect(int getal)
 }
 ```
 
-### Antwoord 8
+### [Antwoord 8](https://bitbucket.org/HR_ELEKTRO/cpl01/src/21bb778913f197417fff700caa6f9a774fd2161d/extra_oefeningen_2/progs/perfect8.c?at=master)
 Dit antwoord is gevonden door het gedrag van de `&&`-operator in antwoord 7 helemaal uit te schijven met `if`-instructies.   
 
 ```
@@ -199,7 +199,7 @@ int isPerfect(int getal)
 }
 ```
 
-### Antwoord 9
+### [Antwoord 9](https://bitbucket.org/HR_ELEKTRO/cpl01/src/21bb778913f197417fff700caa6f9a774fd2161d/extra_oefeningen_2/progs/perfect9.c?at=master)
 Dit antwoord is gevonden door het gedrag van de `&&`-operator in antwoord 7 helemaal uit te schijven met `if ... else`-instructies.   
 
 ```
@@ -245,7 +245,7 @@ int isPerfect(int getal)
 }
 ```
 
-### Antwoord 10
+### [Antwoord 10](https://bitbucket.org/HR_ELEKTRO/cpl01/src/21bb778913f197417fff700caa6f9a774fd2161d/extra_oefeningen_2/progs/perfect10.c?at=master)
 Bij dit antwoord worden de returnwaarden van de vergelijkingen uit antwoord 1 bij elkaar opgeteld. 
 Als deze som 1 is, dan is de parameter getal een perfect getal en als de som 0 oplevert, dan is dat niet zo. 
 Het grote verschil met antwoord 1 is dat bij het gebruik van de operator `+` alle vijf de vergelijkingen altijd zullen worden uitgevoerd. 
@@ -261,7 +261,7 @@ int isPerfect(int getal)
 }
 ```
 
-### Antwoord 11
+### [Antwoord 11](https://bitbucket.org/HR_ELEKTRO/cpl01/src/21bb778913f197417fff700caa6f9a774fd2161d/extra_oefeningen_2/progs/perfect11.c?at=master)
 Bij dit antwoord worden de returnwaarden van de vergelijkingen uit antwoord 7 bij elkaar opgeteld. 
 Als deze som 4 is, dan is de parameter getal een perfect getal en als de som 5 is, dan is dat niet zo. 
 Het grote verschil met antwoord 7 is dat bij het gebruik van de operator `+` alle vijf de vergelijkingen altijd zullen worden uitgevoerd. 
@@ -277,7 +277,7 @@ int isPerfect(int getal)
 }
 ```
 
-### Antwoord 12
+### [Antwoord 12](https://bitbucket.org/HR_ELEKTRO/cpl01/src/21bb778913f197417fff700caa6f9a774fd2161d/extra_oefeningen_2/progs/perfect12.c?at=master)
 Dit antwoord is een variant op antwoord 11 waarbij slim gebruik gemaakt is van het feit dat de som alleen 4 of 5 kan opleveren.
 
 ```
@@ -288,7 +288,7 @@ int isPerfect(int getal)
 }
 ```
 
-### Antwoord 13
+### [Antwoord 13](https://bitbucket.org/HR_ELEKTRO/cpl01/src/21bb778913f197417fff700caa6f9a774fd2161d/extra_oefeningen_2/progs/perfect13.c?at=master)
 Dit antwoord is een variant op antwoord 12 waarbij de haakjes rond de som zijn weggewerkt waardoor de `+`-operatoren veranderen in `-`-operatoren.
 
 ```
@@ -299,7 +299,7 @@ int isPerfect(int getal)
 }
 ```
 
-### Antwoord 14
+### [Antwoord 14](https://bitbucket.org/HR_ELEKTRO/cpl01/src/21bb778913f197417fff700caa6f9a774fd2161d/extra_oefeningen_2/progs/perfect14.c?at=master)
 Bij dit antwoord worden de returnwaarden van de vergelijkingen uit antwoord 7 met elkaar vermenigvuldigd. 
 Als dit product 0 is, dan is de parameter getal een perfect getal en als het product 1 is, dan is dat niet zo. 
 Het grote verschil met antwoord 7 is dat bij het gebruik van de operator `*` alle vijf de vergelijkingen altijd zullen worden uitgevoerd. 
@@ -315,7 +315,7 @@ int isPerfect(int getal)
 }
 ```
 
-### Antwoord 15
+### [Antwoord 15](https://bitbucket.org/HR_ELEKTRO/cpl01/src/21bb778913f197417fff700caa6f9a774fd2161d/extra_oefeningen_2/progs/perfect15.c?at=master)
 Dit antwoord is een variant op antwoord 14 waarbij het inverteren van de waarde van het product op een andere manier is geïmplementeerd. 
 Er zijn nu minder haakjes nodig omdat de operator `-` een lagere prioriteit heeft dan de operator `*`. 
 
@@ -327,7 +327,7 @@ int isPerfect(int getal)
 }
 ```
 
-### Antwoord 16
+### [Antwoord 16](https://bitbucket.org/HR_ELEKTRO/cpl01/src/21bb778913f197417fff700caa6f9a774fd2161d/extra_oefeningen_2/progs/perfect16.c?at=master)
 Bij dit antwoord maken we gebruik van de `? ... :`-operator. 
 Deze operator wordt de conditionele operator genoemd.
 Zie [http://en.cppreference.com/w/c/language/operator_other#Conditional_operator](http://en.cppreference.com/w/c/language/operator_other#Conditional_operator) als je deze operator nog niet kent.
@@ -341,7 +341,7 @@ int isPerfect(int getal)
 }
 ```
 
-### Antwoord 17
+### [Antwoord 17](https://bitbucket.org/HR_ELEKTRO/cpl01/src/21bb778913f197417fff700caa6f9a774fd2161d/extra_oefeningen_2/progs/perfect17.c?at=master)
 Bij dit antwoord maken we gebruik van de `? ... :`-operator. 
 Deze operator wordt de conditionele operator genoemd.
 Zie [http://en.cppreference.com/w/c/language/operator_other#Conditional_operator](http://en.cppreference.com/w/c/language/operator_other#Conditional_operator) als je deze operator nog niet kent.
@@ -355,7 +355,7 @@ int isPerfect(int getal)
 }
 ```
 
-### Antwoord 18
+### [Antwoord 18](https://bitbucket.org/HR_ELEKTRO/cpl01/src/21bb778913f197417fff700caa6f9a774fd2161d/extra_oefeningen_2/progs/perfect18.c?at=master)
 Bij dit antwoord worden de returnwaarden van de vergelijkingen uit antwoord 1 met elkaar gecombineerd met een bitgewijze or-operator `|`.
 Deze `|`-operator moet je niet verwarren met de logische or-operator `||`.
 De bitgewijze or-operator voert (zoals de naam al zegt) een or-operatie uit op alle bits van de operanden. 
@@ -387,7 +387,7 @@ int isPerfect(int getal)
 }
 ```
 
-### Antwoord 19
+### [Antwoord 19](https://bitbucket.org/HR_ELEKTRO/cpl01/src/21bb778913f197417fff700caa6f9a774fd2161d/extra_oefeningen_2/progs/perfect19.c?at=master)
 Bij dit antwoord worden de returnwaarden van de vergelijkingen uit antwoord 7 met elkaar gecombineerd met een bitgewijze and-operator `&`.
 Deze `&`-operator moet je niet verwarren met de logische and-operator `&&`.
 De bitgewijze and-operator voert (zoals de naam al zegt) een and-operatie uit op alle bits van de operanden. 
@@ -419,7 +419,7 @@ int isPerfect(int getal)
 }
 ```
 
-### Antwoord 20
+### [Antwoord 20](https://bitbucket.org/HR_ELEKTRO/cpl01/src/21bb778913f197417fff700caa6f9a774fd2161d/extra_oefeningen_2/progs/perfect20.c?at=master)
 Dit antwoord is een variant van antwoord 7.
 Bij dit antwoord is gebruik gemaakt van de bitgewijze not-operator `~`.
 Deze `~`-operator moet je niet verwarren met de logische not-operator `!`.
@@ -453,7 +453,7 @@ int isPerfect(int getal)
 }
 ```
 
-### Antwoord 21
+### [Antwoord 21](https://bitbucket.org/HR_ELEKTRO/cpl01/src/21bb778913f197417fff700caa6f9a774fd2161d/extra_oefeningen_2/progs/perfect21.c?at=master)
 Dit antwoord is een variant van antwoord 7 waarbij de `!`-operator vervangen is door een extra vergelijking.
 
 ```
@@ -463,5 +463,3 @@ int isPerfect(int getal)
     return (getal != 6 && getal != 28 && getal != 496 && getal != 8128 && getal != 33550336) == 0;
 }
 ```
-
-

@@ -2,7 +2,7 @@
 
 Als je in C programma een getal inleest met `scanf` dan gebeuren er vreemde dingen als je in plaats van een getal letters intypt.
 
-Bijvoorbeeld [probleem.c](https://bitbucket.org/HR_ELEKTRO/cpl01/raw/cb28cf7e964de73a535a778401c88b51963d299e/scanf/progs/probleem.c):
+Bijvoorbeeld [probleem.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/21bb778913f197417fff700caa6f9a774fd2161d/scanf/progs/probleem.c?at=master):
 
 ```
 #!C
@@ -29,7 +29,7 @@ Het getal is 55.
 ## Oplossing 1 ##
 Deze fout kun je vrij eenvoudig afvangen door de returnwaarde van de functie `scanf` te testen. Deze functie geeft de integer waarde `EOF` terug als er iets fout gaat bij het inlezen. Anders geeft de functie het aantal variabelen terug dat succesvol is geconverteerd en ingelezen.
 
-[oplossing1.c](https://bitbucket.org/HR_ELEKTRO/cpl01/raw/cb28cf7e964de73a535a778401c88b51963d299e/scanf/progs/oplossing1.c):
+[oplossing1.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/21bb778913f197417fff700caa6f9a774fd2161d/scanf/progs/oplossing1.c?at=master):
 
 ```
 #!C
@@ -83,7 +83,7 @@ Het ingelezen getal is 23.
 ## Oplossing 2 ##
 Het bij oplossing 1 gegeven programma geeft als je een woord intypt voor elke letter een aparte foutmelding. Dat is een beetje overdreven. Je kunt dit in Windows voorkomen door voordat je `scanf` aanroept alle nog aanwezig invoer weg te gooien door `fflush(stdin)` aan te roepen. Het bij oplossing 1 gegeven programma maakt als het inlezen niet lukt nog onderscheid tussen een leesfout en verkeerde invoer. Vaak willen we de `scanf` net zolang herhalen totdat het inlezen is gelukt zonder dat we er in geïnteresseerd zijn waarom het niet lukt.
 
-[oplossing2.c](https://bitbucket.org/HR_ELEKTRO/cpl01/raw/cb28cf7e964de73a535a778401c88b51963d299e/scanf/progs/oplossing2.c):
+[oplossing2.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/21bb778913f197417fff700caa6f9a774fd2161d/scanf/progs/oplossing2.c?at=master):
 
 ```
 #!C
@@ -124,7 +124,7 @@ Het bij oplossing 2 gegeven programma werkt alleen correct op het Windows operat
 `stdin` is een input steam dus de aanroep `ffush(stdin)` is **undefined**.
 De onderstaande oplossing maakt alleen gebruik van `scanf` en werkt correct op alle operating systems.
 
-[oplossing3.c](https://bitbucket.org/HR_ELEKTRO/cpl01/raw/cb28cf7e964de73a535a778401c88b51963d299e/scanf/progs/oplossing3.c):
+[oplossing3.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/21bb778913f197417fff700caa6f9a774fd2161d/scanf/progs/oplossing3.c?at=master):
 
 ```
 #!C

@@ -10,8 +10,3 @@ Een stap voor stap uitwerking van deze opdracht is gegeven in de volgende docume
 
 - [TafelsStapVoorStap.pdf](https://bitbucket.org/HR_ELEKTRO/cpl01/downloads/TafelsStapVoorStap.pdf): Deze versie is bedoeld om (dubbelzijdig) uit te printen.
 - [TafelsStapVoorStapEbook.pdf](https://bitbucket.org/HR_ELEKTRO/cpl01/downloads/TafelsStapVoorStapEbook.pdf): Deze versie is bedoeld om van een scherm te lezen.
-
-
-
-
-
