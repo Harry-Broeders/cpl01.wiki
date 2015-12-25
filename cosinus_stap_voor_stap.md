@@ -1,4 +1,4 @@
-# Stap voor stap uitwerking van een eenvoudige C opdracht #
+# Nog een stap voor stap uitwerking van een eenvoudige C opdracht #
 
 Bij de module [CPL01](Home.md) krijg je regelmatig een opdracht die als volgt begint: "Schrijf een programma dat ...". Hoe pak je zoiets (als beginnend programmeur) nu aan? 
 

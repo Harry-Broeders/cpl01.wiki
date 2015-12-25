@@ -7,6 +7,8 @@ foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedba
 
 ## Extra studiemateriaal:
 
+- [Stap voor stap uitwerking van een eenvoudige C opdracht](tafels_stap_voor_stap.md)
+- [Nog een stap voor stap uitwerking van een eenvoudige C opdracht](cosinus_stap_voor_stap.md)
 - [Extra oefeningen 1](extra_oefeningen_1.md)
 - [Voorbeelden van functies in C.](functies.md)
 - [Gebruik, op een PC, `double` in plaats van `float`](double.md) 
