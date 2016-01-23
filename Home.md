@@ -17,7 +17,7 @@ foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedba
 ## Toetsing
 - 2015-2016 kwartaal 2:
 	- [Deeltoets 1.](2015-2016-kw2_deeltoets_1.md)
-	- Deeltoets 2.
+	- [Deeltoets 2](2015-2016-kw2_deeltoets_2.md).
 	- Herkansing.
 - 2015-2016 kwartaal 4:
 	- Deeltoets 1.
