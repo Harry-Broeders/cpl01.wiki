@@ -1,15 +1,21 @@
-# Nog een stap voor stap uitwerking van een eenvoudige C opdracht #
+# Een stapje verder: Sudoku puzzels oplossen #
 
-Bij de module [CPL01](Home.md) krijg je regelmatig een opdracht die als volgt begint: "Schrijf een programma dat ...". Hoe pak je zoiets (als beginnend programmeur) nu aan? 
+Bij de module [CPL01](Home.md) heb je de basisbeginselen van de programmeertaal C geleerd.
 
-Op de webpagina [Tafels stap voor stap](tafels_stap_voor_stap.md) leg ik uit hoe je de volgende opdracht aanpakt: schrijf een programma dat een geheel getal 0 < *n* < 7 inleest en vervolgens de tafels van vermenigvuldiging van 1 t/m *n* naast elkaar afdrukt. Ik raad je aan om dat voorbeeld eerst te bestuderen! Op
-deze webpagina leg ik uit hoe je de volgende opdracht aanpakt: benader cos(*x*)
-met een Taylorreeks. Het aantal termen dat gebruikt moet worden om de
-cosinus te benaderen is variabel en moet door het programma worden ingelezen.
+Als je het leuk of belangrijk vindt om je programmeervaardigheden verder te ontwikkelen dan kun je met behulp van het onderstaande document stap voor stap een programma leren ontwikkelen dat Sudoku puzzels op kan lossen.
 
-Als je niet weet wat een Taylorreeks is, kijk dan op [Wikipedia](https://nl.wikipedia.org/wiki/Taylorreeks).
+Daarbij leer je ook de niet bij [CPL01](Home.md) behandelde onderwerpen:
 
-Een stap voor stap uitwerking van deze opdracht is gegeven in de volgende documenten:
+- het type [bool](http://en.cppreference.com/w/c/types/boolean);
+- [recursieve functies](https://nl.wikipedia.org/wiki/Recursie\_\%28informatica\%29);
+- [backtracking](https://nl.wikipedia.org/wiki/Backtracking);
+- gegevens inlezen vanuit een bestand;
+- [command line arguments](http://en.cppreference.com/w/c/language/main_function); 
+- de executietijd van een programma bepalen m.b.v. de PowerShell in Windows;
+- een programma optimaliseren met behulp van de compiler;
+- een programma optimaliseren door een algoritme te verbeteren.
 
-- [CosinusStapVoorStap.pdf](https://bitbucket.org/HR_ELEKTRO/cpl01/downloads/CosinusStapVoorStap.pdf): Deze versie is bedoeld om (dubbelzijdig) uit te printen.
-- [CosinusStapVoorStapEbook.pdf](https://bitbucket.org/HR_ELEKTRO/cpl01/downloads/CosinusStapVoorStapEbook.pdf): Deze versie is bedoeld om van een scherm te lezen.
+Zie:
+
+- [sudoku.pdf](https://bitbucket.org/HR_ELEKTRO/cpl01/downloads/sudoku.pdf): Deze versie is bedoeld om (dubbelzijdig) uit te printen.
+- [sudokuEbook.pdf](https://bitbucket.org/HR_ELEKTRO/cpl01/downloads/sudokuEbook.pdf): Deze versie is bedoeld om van een scherm te lezen.

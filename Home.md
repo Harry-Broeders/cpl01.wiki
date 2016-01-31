@@ -13,6 +13,7 @@ foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedba
 - [Voorbeelden van functies in C.](functies.md)
 - [Gebruik, op een PC, `double` in plaats van `float`](double.md) 
 - [Extra oefeningen 2](extra_oefeningen_2.md)
+- [Een stapje verder: Sudoku puzzels oplossen](sudoku.md)
 
 ## Toetsing
 - 2015-2016 kwartaal 2:
