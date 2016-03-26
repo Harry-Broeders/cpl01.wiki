@@ -9,6 +9,24 @@ Bedenk wel dat er altijd vele oplossingen mogelijk zijn.
 
 Alle onderstaande programma's zijn geschreven in C99 en bij het compileren moeten de volgende opties worden gebruikt: `-std=c99 -pedantic -Wall`.
 
+- [Perfecte getallen](#perfecte-getallen)
+- [Minimum](#minimum)
+- [Binair afdrukken van een integer](#binair-afdrukken-van-een-integer)
+- [Getallen uitschrijven](#getallen-uitschrijven)
+	- [Getallen van 1 tot 10 uitschrijven](#getallen-van-1-tot-10-uitschrijven)
+	- [Getallen van 1 tot 100 uitschrijven](#getallen-van-1-tot-100-uitschrijven)
+	- [Getallen van 1 tot 1000 uitschrijven](#getallen-van-1-tot-1000-uitschrijven)
+- [abc-formule](#abc-formule)
+- [Omdraaien](#omdraaien)
+- [Onvoldoendes](#onvoldoendes)
+- [Uniek](#uniek)
+- [8 bits binair naar integer](#8-bits-binair-naar-integer)
+- [Magisch vierkant](#magisch-vierkant)
+- [Vervang spaties door underscores](#vervang-spaties-door-underscores)
+- [Spiegelwoord](#spiegelwoord)
+- [CamelCase](#camelcase)
+- [Efficiëntere uniek](#efficintere-uniek)
+
 ## Perfecte getallen
 Een perfect getal is een getal dat gelijk is aan de som van al zijn eigen delers (behalve zichzelf).
 Bijvoorbeeld: 28 is (slechts) deelbaar door 14, 7, 4, 2 en 1 en 14 + 7 + 4 + 2 + 1 = 28, dus 28 is een perfect getal.
