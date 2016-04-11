@@ -32,8 +32,8 @@ foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedba
 
 ## Markdown
 
-|   |   |   |   |   |
+| 1  |2   | 3 |4   | 5  |
 |---|---|---|---|---|
-|   |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
+|a   | b  |c   |d   |e   |
+|   |   |   |   |  f |
+|  h |   |  g |   |   |
