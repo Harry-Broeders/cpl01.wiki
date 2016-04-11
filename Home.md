@@ -29,11 +29,3 @@ foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedba
 
 - [Hoe maak je nu eigenlijk zo'n programma?](tafels_stap_voor_stap.md)
 - [Hoe voorkom ik dat mijn programma rare dingen doet als in plaats van een getal een letter wordt ingetypt?](scanf.md)
-
-## Markdown
-
-| 1  |2   | 3 |4   | 5  |
-|---|---|---|---|---|
-|a   | b  |c   |d   |e   |
-|   |   |   |   |  f |
-|  h |   |  g |   |   |
