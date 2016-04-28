@@ -8,10 +8,11 @@ foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedba
 ## Extra studiemateriaal:
 
 - [Stap voor stap uitwerking van een eenvoudige C opdracht](tafels_stap_voor_stap.md)
+- [Debuggen met Code::Blocks](debuggen.md)
 - [Nog een stap voor stap uitwerking van een eenvoudige C opdracht](cosinus_stap_voor_stap.md)
 - [Extra oefeningen 1](extra_oefeningen_1.md)
+- [Gebruik, op een PC, `double` in plaats van `float`](double.md)
 - [Voorbeelden van functies in C.](functies.md)
-- [Gebruik, op een PC, `double` in plaats van `float`](double.md) 
 - [Extra oefeningen 2](extra_oefeningen_2.md)
 - [Een stapje verder: Sudoku puzzels oplossen](sudoku.md)
 
