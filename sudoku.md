@@ -6,7 +6,6 @@ Als je het leuk of belangrijk vindt om je programmeervaardigheden verder te ontw
 
 Daarbij leer je ook de niet bij [CPL01](Home.md) behandelde onderwerpen:
 
-- het type [bool](http://en.cppreference.com/w/c/types/boolean);
 - [recursieve functies](https://nl.wikipedia.org/wiki/Recursie\_\%28informatica\%29);
 - [backtracking](https://nl.wikipedia.org/wiki/Backtracking);
 - gegevens inlezen vanuit een bestand;
