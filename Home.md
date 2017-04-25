@@ -22,9 +22,9 @@ foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedba
 	- [Deeltoets 2](2015-2016-kw2_deeltoets_2.md).
 	- [Herkansing](2015-2016-kw2_herkansing.md).
 - 2015-2016 kwartaal 4:
-	- Deeltoets 1.
-	- Deeltoets 2.
-	- Herkansing.
+	- [Deeltoets 1.](2015-2016-kw4_deeltoets_1.md)
+	- [Deeltoets 2](2015-2016-kw4_deeltoets_2.md).
+	- [Herkansing](2015-2016-kw4_herkansing.md).
 
 ## Antwoorden op 'veel' gestelde vragen:
 

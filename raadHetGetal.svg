@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created by Flowgorithm 2.4.3 (http://flowgorithm.org) -->
+
+<svg xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg" version="1.1" width="1568" height="2310">
+	<rect x="0" y="0" width="1568" height="2310" fill="#FFFFFF"/>
+	<g>
+		<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="406,168 406,236"/>
+		<polygon fill="#404040" stroke="none" points="406,252 421,224 390,224"/>
+		<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="406,2058 406,2126"/>
+		<polygon fill="#404040" stroke="none" points="406,2142 421,2114 390,2114"/>
+		<g>
+			<path fill="#F0D0FF" stroke="#9070A0" stroke-width="4" stroke-dasharray="none" d="M 294,56 A 56,56 0 0,0 294,168 L 518,168 A 56,56 0 0,0 518,56 Z"/>
+			<text x="406" y="73" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+				<tspan x="406" dy="56" unicode-bidi="embed">Main</tspan>
+			</text>
+		</g>
+		<g>
+			<path fill="#F0D0FF" stroke="#9070A0" stroke-width="4" stroke-dasharray="none" d="M 294,2142 A 56,56 0 0,0 294,2254 L 518,2254 A 56,56 0 0,0 518,2142 Z"/>
+			<text x="406" y="2159" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+				<tspan x="406" dy="56" unicode-bidi="embed">End</tspan>
+			</text>
+		</g>
+		<g>
+			<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="406,420 406,488"/>
+			<polygon fill="#404040" stroke="none" points="406,504 421,476 390,476"/>
+			<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="406,644 406,712"/>
+			<polygon fill="#404040" stroke="none" points="406,728 421,700 390,700"/>
+			<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="406,840 406,908"/>
+			<polygon fill="#404040" stroke="none" points="406,924 421,896 390,896"/>
+			<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="406,1064 406,1132"/>
+			<polygon fill="#404040" stroke="none" points="406,1148 421,1120 390,1120"/>
+			<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="406,1736 406,1874"/>
+			<polygon fill="#404040" stroke="none" points="406,1890 421,1862 390,1862"/>
+			<g>
+				<path fill="#D0FFD0" stroke="#70A070" stroke-width="4" stroke-dasharray="none" d="M 154,252 L 70,420 L 658,420 L 742,252 Z"/>
+				<text x="406" y="269" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+					<tspan x="406" dy="56" unicode-bidi="embed">Output &quot;@Speler 1: voer </tspan>
+					<tspan x="406" dy="56" unicode-bidi="embed">getal in: &quot;</tspan>
+				</text>
+			</g>
+			<g>
+				<path fill="#FFFFD0" stroke="#A0A070" stroke-width="4" stroke-dasharray="none" d="M 154,504 L 154,644 L 658,644 L 658,504 Z"/>
+				<polyline fill="none" stroke="#A0A070" stroke-width="4" stroke-dasharray="none" points="154,532 658,532"/>
+				<polyline fill="none" stroke="#A0A070" stroke-width="4" stroke-dasharray="none" points="182,504 182,644"/>
+				<text x="420" y="549" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+					<tspan x="420" dy="56" unicode-bidi="embed">Integer getalSpeler1</tspan>
+				</text>
+			</g>
+			<g>
+				<path fill="#D0E0FF" stroke="#7080A0" stroke-width="4" stroke-dasharray="none" d="M 210,728 L 154,840 L 602,840 L 658,728 Z"/>
+				<text x="406" y="745" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+					<tspan x="406" dy="56" unicode-bidi="embed">Input getalSpeler1</tspan>
+				</text>
+			</g>
+			<g>
+				<path fill="#FFFFD0" stroke="#A0A070" stroke-width="4" stroke-dasharray="none" d="M 154,924 L 154,1064 L 658,1064 L 658,924 Z"/>
+				<polyline fill="none" stroke="#A0A070" stroke-width="4" stroke-dasharray="none" points="154,952 658,952"/>
+				<polyline fill="none" stroke="#A0A070" stroke-width="4" stroke-dasharray="none" points="182,924 182,1064"/>
+				<text x="420" y="969" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+					<tspan x="420" dy="56" unicode-bidi="embed">Integer getalSpeler2</tspan>
+				</text>
+			</g>
+			<g>
+				<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="434,1176 1134,1176 1134,1216"/>
+				<polygon fill="#404040" stroke="none" points="1134,1232 1149,1204 1118,1204"/>
+				<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="1134,1596 1134,1680 771,1680"/>
+				<polygon fill="#404040" stroke="none" points="756,1680 783,1695 783,1664"/>
+				<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="406,1624 406,1219"/>
+				<polygon fill="#404040" stroke="none" points="406,1204 390,1231 421,1231"/>
+				<text x="336" y="1543" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+					<tspan x="336" dy="56" unicode-bidi="embed">True</tspan>
+				</text>
+				<text x="322" y="1739" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+					<tspan x="322" dy="56" unicode-bidi="embed">False</tspan>
+				</text>
+				<g>
+					<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="1134,1400 1134,1468"/>
+					<polygon fill="#404040" stroke="none" points="1134,1484 1149,1456 1118,1456"/>
+					<g>
+						<path fill="#D0FFD0" stroke="#70A070" stroke-width="4" stroke-dasharray="none" d="M 840,1232 L 756,1400 L 1428,1400 L 1512,1232 Z"/>
+						<text x="1134" y="1249" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+							<tspan x="1134" dy="56" unicode-bidi="embed">Output &quot;@Speler 2: Raad het </tspan>
+							<tspan x="1134" dy="56" unicode-bidi="embed">getal: &quot;</tspan>
+						</text>
+					</g>
+					<g>
+						<path fill="#D0E0FF" stroke="#7080A0" stroke-width="4" stroke-dasharray="none" d="M 938,1484 L 882,1596 L 1330,1596 L 1386,1484 Z"/>
+						<text x="1134" y="1501" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+							<tspan x="1134" dy="56" unicode-bidi="embed">Input getalSpeler2</tspan>
+						</text>
+					</g>
+				</g>
+				<g>
+					<path fill="#FFE0A0" stroke="#A08040" stroke-width="4" stroke-dasharray="none" d="M 112,1624 L 56,1680 L 112,1736 L 700,1736 L 756,1680 L 700,1624 Z"/>
+					<text x="406" y="1641" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+						<tspan x="406" dy="56" unicode-bidi="embed">getalSpeler1 != getalSpeler2</tspan>
+					</text>
+				</g>
+				<ellipse cx="406" cy="1176" rx="28" ry="28" fill="#FFE0A0" stroke="#A08040" stroke-width="4"/>
+			</g>
+			<g>
+				<path fill="#D0FFD0" stroke="#70A070" stroke-width="4" stroke-dasharray="none" d="M 168,1890 L 84,2058 L 644,2058 L 728,1890 Z"/>
+				<text x="406" y="1907" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+					<tspan x="406" dy="56" unicode-bidi="embed">Output &quot;Dit is het juiste </tspan>
+					<tspan x="406" dy="56" unicode-bidi="embed">getal!&quot;</tspan>
+				</text>
+			</g>
+		</g>
+	</g>
+</svg>
