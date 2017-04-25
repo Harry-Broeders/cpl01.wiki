@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created by Flowgorithm 2.4.3 (http://flowgorithm.org) -->
+
+<svg xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg" version="1.1" width="4270" height="6748">
+	<rect x="0" y="0" width="4270" height="6748" fill="#FFFFFF"/>
+	<g>
+		<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="588,168 588,236"/>
+		<polygon fill="#404040" stroke="none" points="588,252 603,224 572,224"/>
+		<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="588,6272 588,6564"/>
+		<polygon fill="#404040" stroke="none" points="588,6580 603,6552 572,6552"/>
+		<g>
+			<path fill="#F0D0FF" stroke="#9070A0" stroke-width="4" stroke-dasharray="none" d="M 476,56 A 56,56 0 0,0 476,168 L 700,168 A 56,56 0 0,0 700,56 Z"/>
+			<text x="588" y="73" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+				<tspan x="588" dy="56" unicode-bidi="embed">Main</tspan>
+			</text>
+		</g>
+		<g>
+			<path fill="#F0D0FF" stroke="#9070A0" stroke-width="4" stroke-dasharray="none" d="M 476,6580 A 56,56 0 0,0 476,6692 L 700,6692 A 56,56 0 0,0 700,6580 Z"/>
+			<text x="588" y="6597" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+				<tspan x="588" dy="56" unicode-bidi="embed">End</tspan>
+			</text>
+		</g>
+		<g>
+			<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="588,392 588,460"/>
+			<polygon fill="#404040" stroke="none" points="588,476 603,448 572,448"/>
+			<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="588,616 588,684"/>
+			<polygon fill="#404040" stroke="none" points="588,700 603,672 572,672"/>
+			<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="588,812 588,880"/>
+			<polygon fill="#404040" stroke="none" points="588,896 603,868 572,868"/>
+			<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="588,1036 588,1104"/>
+			<polygon fill="#404040" stroke="none" points="588,1120 603,1092 572,1092"/>
+			<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="588,1232 588,1300"/>
+			<polygon fill="#404040" stroke="none" points="588,1316 603,1288 572,1288"/>
+			<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="588,1428 588,1496"/>
+			<polygon fill="#404040" stroke="none" points="588,1512 603,1484 572,1484"/>
+			<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="588,3262 588,3584"/>
+			<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="588,3584 588,3820"/>
+			<polygon fill="#404040" stroke="none" points="588,3836 603,3808 572,3808"/>
+			<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="588,4284 588,4508"/>
+			<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="588,4508 588,4716"/>
+			<polygon fill="#404040" stroke="none" points="588,4732 603,4704 572,4704"/>
+			<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="588,4844 588,4912"/>
+			<polygon fill="#404040" stroke="none" points="588,4928 603,4900 572,4900"/>
+			<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="588,5068 588,5150"/>
+			<polygon fill="#404040" stroke="none" points="588,5166 603,5138 572,5138"/>
+			<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="588,5278 588,5726"/>
+			<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="588,5726 588,5934"/>
+			<polygon fill="#404040" stroke="none" points="588,5950 603,5922 572,5922"/>
+			<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="588,6062 588,6144"/>
+			<polygon fill="#404040" stroke="none" points="588,6160 603,6132 572,6132"/>
+			<g>
+				<path fill="#FFFFD0" stroke="#A0A070" stroke-width="4" stroke-dasharray="none" d="M 392,252 L 392,392 L 784,392 L 784,252 Z"/>
+				<polyline fill="none" stroke="#A0A070" stroke-width="4" stroke-dasharray="none" points="392,280 784,280"/>
+				<polyline fill="none" stroke="#A0A070" stroke-width="4" stroke-dasharray="none" points="420,252 420,392"/>
+				<text x="602" y="297" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+					<tspan x="602" dy="56" unicode-bidi="embed">Integer muntje</tspan>
+				</text>
+			</g>
+			<g>
+				<path fill="#FFFFD0" stroke="#A0A070" stroke-width="4" stroke-dasharray="none" d="M 294,476 L 294,616 L 882,616 L 882,476 Z"/>
+				<polyline fill="none" stroke="#A0A070" stroke-width="4" stroke-dasharray="none" points="294,504 882,504"/>
+				<polyline fill="none" stroke="#A0A070" stroke-width="4" stroke-dasharray="none" points="322,476 322,616"/>
+				<text x="602" y="521" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+					<tspan x="602" dy="56" unicode-bidi="embed">Integer aantalMuntjes20</tspan>
+				</text>
+			</g>
+			<g>
+				<path fill="#FFFFD0" stroke="#A0A070" stroke-width="4" stroke-dasharray="none" d="M 350,700 L 350,812 L 826,812 L 826,700 Z"/>
+				<text x="588" y="717" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+					<tspan x="588" dy="56" unicode-bidi="embed">aantalMuntjes20 = 0</tspan>
+				</text>
+			</g>
+			<g>
+				<path fill="#FFFFD0" stroke="#A0A070" stroke-width="4" stroke-dasharray="none" d="M 294,896 L 294,1036 L 882,1036 L 882,896 Z"/>
+				<polyline fill="none" stroke="#A0A070" stroke-width="4" stroke-dasharray="none" points="294,924 882,924"/>
+				<polyline fill="none" stroke="#A0A070" stroke-width="4" stroke-dasharray="none" points="322,896 322,1036"/>
+				<text x="602" y="941" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+					<tspan x="602" dy="56" unicode-bidi="embed">Integer aantalMuntjes50</tspan>
+				</text>
+			</g>
+			<g>
+				<path fill="#FFFFD0" stroke="#A0A070" stroke-width="4" stroke-dasharray="none" d="M 350,1120 L 350,1232 L 826,1232 L 826,1120 Z"/>
+				<text x="588" y="1137" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+					<tspan x="588" dy="56" unicode-bidi="embed">aantalMuntjes50 = 0</tspan>
+				</text>
+			</g>
+			<g>
+				<path fill="#D0FFD0" stroke="#70A070" stroke-width="4" stroke-dasharray="none" d="M 322,1316 L 266,1428 L 854,1428 L 910,1316 Z"/>
+				<text x="588" y="1333" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+					<tspan x="588" dy="56" unicode-bidi="embed">Output &quot;Voer muntjes in:&quot;</tspan>
+				</text>
+			</g>
+			<g>
+				<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="616,1540 3542,1540 3542,1580"/>
+				<polygon fill="#404040" stroke="none" points="3542,1596 3557,1568 3526,1568"/>
+				<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="3542,3122 3542,3206 785,3206"/>
+				<polygon fill="#404040" stroke="none" points="770,3206 797,3221 797,3190"/>
+				<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="588,3150 588,1583"/>
+				<polygon fill="#404040" stroke="none" points="588,1568 572,1595 603,1595"/>
+				<text x="518" y="3069" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+					<tspan x="518" dy="56" unicode-bidi="embed">True</tspan>
+				</text>
+				<text x="504" y="3265" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+					<tspan x="504" dy="56" unicode-bidi="embed">False</tspan>
+				</text>
+				<g>
+					<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="3542,1708 3542,1776"/>
+					<polygon fill="#404040" stroke="none" points="3542,1792 3557,1764 3526,1764"/>
+					<g>
+						<path fill="#D0E0FF" stroke="#7080A0" stroke-width="4" stroke-dasharray="none" d="M 3402,1596 L 3346,1708 L 3682,1708 L 3738,1596 Z"/>
+						<text x="3542" y="1613" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+							<tspan x="3542" dy="56" unicode-bidi="embed">Input muntje</tspan>
+						</text>
+					</g>
+					<g>
+						<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="3724,1890 3976,1890 3976,2000"/>
+						<polygon fill="#404040" stroke="none" points="3976,2016 3991,1988 3960,1988"/>
+						<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="3976,2184 3976,3094 3585,3094"/>
+						<polygon fill="#404040" stroke="none" points="3570,3094 3597,3109 3597,3078"/>
+						<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="3360,1890 2674,1890 2674,2000"/>
+						<polygon fill="#404040" stroke="none" points="2674,2016 2689,1988 2658,1988"/>
+						<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="2674,2996 2674,3094 3498,3094"/>
+						<polygon fill="#404040" stroke="none" points="3514,3094 3486,3078 3486,3109"/>
+						<g>
+							<path fill="#FFD0D0" stroke="#A07070" stroke-width="4" stroke-dasharray="none" d="M 3542,1792 L 3346,1890 L 3542,1988 L 3738,1890 Z"/>
+							<text x="3542" y="1851" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+								<tspan x="3542" dy="56" unicode-bidi="embed">muntje == 20</tspan>
+							</text>
+						</g>
+						<g>
+							<path fill="#FFFFD0" stroke="#A0A070" stroke-width="4" stroke-dasharray="none" d="M 3738,2016 L 3738,2184 L 4214,2184 L 4214,2016 Z"/>
+							<text x="3976" y="2033" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+								<tspan x="3976" dy="56" unicode-bidi="embed">aantalMuntjes20 = </tspan>
+								<tspan x="3976" dy="56" unicode-bidi="embed">aantalMuntjes20 + 1</tspan>
+							</text>
+						</g>
+						<g>
+							<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="2856,2114 3108,2114 3108,2224"/>
+							<polygon fill="#404040" stroke="none" points="3108,2240 3123,2212 3092,2212"/>
+							<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="3108,2408 3108,2968 2717,2968"/>
+							<polygon fill="#404040" stroke="none" points="2702,2968 2729,2983 2729,2952"/>
+							<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="2492,2114 1652,2114 1652,2224"/>
+							<polygon fill="#404040" stroke="none" points="1652,2240 1667,2212 1636,2212"/>
+							<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="1652,2870 1652,2968 2630,2968"/>
+							<polygon fill="#404040" stroke="none" points="2646,2968 2618,2952 2618,2983"/>
+							<g>
+								<path fill="#FFD0D0" stroke="#A07070" stroke-width="4" stroke-dasharray="none" d="M 2674,2016 L 2478,2114 L 2674,2212 L 2870,2114 Z"/>
+								<text x="2674" y="2075" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+									<tspan x="2674" dy="56" unicode-bidi="embed">muntje == 50</tspan>
+								</text>
+							</g>
+							<g>
+								<path fill="#FFFFD0" stroke="#A0A070" stroke-width="4" stroke-dasharray="none" d="M 2870,2240 L 2870,2408 L 3346,2408 L 3346,2240 Z"/>
+								<text x="3108" y="2257" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+									<tspan x="3108" dy="56" unicode-bidi="embed">aantalMuntjes50 = </tspan>
+									<tspan x="3108" dy="56" unicode-bidi="embed">aantalMuntjes50 + 1</tspan>
+								</text>
+							</g>
+							<g>
+								<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="1820,2338 2156,2338 2156,2448"/>
+								<polygon fill="#404040" stroke="none" points="2156,2464 2171,2436 2140,2436"/>
+								<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="2156,2576 2156,2842 1695,2842"/>
+								<polygon fill="#404040" stroke="none" points="1680,2842 1707,2857 1707,2826"/>
+								<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="1484,2338 770,2338 770,2604"/>
+								<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="770,2604 770,2842 1608,2842"/>
+								<polygon fill="#404040" stroke="none" points="1624,2842 1596,2826 1596,2857"/>
+								<g>
+									<path fill="#FFD0D0" stroke="#A07070" stroke-width="4" stroke-dasharray="none" d="M 1652,2240 L 1470,2338 L 1652,2436 L 1834,2338 Z"/>
+									<text x="1652" y="2299" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+										<tspan x="1652" dy="56" unicode-bidi="embed">muntje &gt;= 0</tspan>
+									</text>
+								</g>
+								<g>
+									<path fill="#D0FFD0" stroke="#70A070" stroke-width="4" stroke-dasharray="none" d="M 1890,2464 L 1834,2576 L 2422,2576 L 2478,2464 Z"/>
+									<text x="2156" y="2481" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+										<tspan x="2156" dy="56" unicode-bidi="embed">Output &quot;Ongeldig muntje!&quot;</tspan>
+									</text>
+								</g>
+								<g>
+									<path fill="#FFFFFF" stroke="#606060" stroke-width="4" stroke-dasharray="8,8" d="M 882,2464 L 882,2744 L 1470,2744 L 1470,2464 Z"/>
+									<polyline fill="none" stroke="#606060" stroke-width="4" stroke-dasharray="4,8" points="770,2604 882,2604"/>
+									<text x="1176" y="2481" fill="#505050" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+										<tspan x="1176" dy="56" unicode-bidi="embed">Niets doen, want er is een </tspan>
+										<tspan x="1176" dy="56" unicode-bidi="embed">negatief getal ingevoerd </tspan>
+										<tspan x="1176" dy="56" unicode-bidi="embed">waarmee het herhaald </tspan>
+										<tspan x="1176" dy="56" unicode-bidi="embed">inlezen wordt afgesloten.</tspan>
+									</text>
+								</g>
+								<ellipse cx="1652" cy="2842" rx="28" ry="28" fill="#FFD0D0" stroke="#A07070" stroke-width="4"/>
+								<text x="1904" y="2257" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+									<tspan x="1904" dy="56" unicode-bidi="embed">True</tspan>
+								</text>
+								<text x="1386" y="2257" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+									<tspan x="1386" dy="56" unicode-bidi="embed">False</tspan>
+								</text>
+							</g>
+							<ellipse cx="2674" cy="2968" rx="28" ry="28" fill="#FFD0D0" stroke="#A07070" stroke-width="4"/>
+							<text x="2940" y="2033" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+								<tspan x="2940" dy="56" unicode-bidi="embed">True</tspan>
+							</text>
+							<text x="2394" y="2033" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+								<tspan x="2394" dy="56" unicode-bidi="embed">False</tspan>
+							</text>
+						</g>
+						<ellipse cx="3542" cy="3094" rx="28" ry="28" fill="#FFD0D0" stroke="#A07070" stroke-width="4"/>
+						<text x="3808" y="1809" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+							<tspan x="3808" dy="56" unicode-bidi="embed">True</tspan>
+						</text>
+						<text x="3262" y="1809" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+							<tspan x="3262" dy="56" unicode-bidi="embed">False</tspan>
+						</text>
+					</g>
+				</g>
+				<g>
+					<path fill="#FFE0A0" stroke="#A08040" stroke-width="4" stroke-dasharray="none" d="M 462,3150 L 406,3206 L 462,3262 L 714,3262 L 770,3206 L 714,3150 Z"/>
+					<text x="588" y="3167" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+						<tspan x="588" dy="56" unicode-bidi="embed">muntje &gt;= 0</tspan>
+					</text>
+				</g>
+				<ellipse cx="588" cy="1540" rx="28" ry="28" fill="#FFE0A0" stroke="#A08040" stroke-width="4"/>
+			</g>
+			<g>
+				<path fill="#FFFFFF" stroke="#606060" stroke-width="4" stroke-dasharray="8,8" d="M 700,3416 L 700,3752 L 1316,3752 L 1316,3416 Z"/>
+				<polyline fill="none" stroke="#606060" stroke-width="4" stroke-dasharray="4,8" points="588,3584 700,3584"/>
+				<text x="1008" y="3433" fill="#505050" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+					<tspan x="1008" dy="56" unicode-bidi="embed">Onderstaande waarde in </tspan>
+					<tspan x="1008" dy="56" unicode-bidi="embed">euro moet met 2 cijfers </tspan>
+					<tspan x="1008" dy="56" unicode-bidi="embed">achter de decimale punt </tspan>
+					<tspan x="1008" dy="56" unicode-bidi="embed">worden afgedrukt, maar dat </tspan>
+					<tspan x="1008" dy="56" unicode-bidi="embed">kan niet in Flowgorithm.</tspan>
+				</text>
+			</g>
+			<g>
+				<path fill="#D0FFD0" stroke="#70A070" stroke-width="4" stroke-dasharray="none" d="M 280,3836 L 56,4284 L 896,4284 L 1120,3836 Z"/>
+				<text x="588" y="3853" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+					<tspan x="588" dy="56" unicode-bidi="embed">Output &quot;Het aantal muntjes is </tspan>
+					<tspan x="588" dy="56" unicode-bidi="embed">&quot; &amp; aantalMuntjes20 + </tspan>
+					<tspan x="588" dy="56" unicode-bidi="embed">aantalMuntjes50 &amp; &quot;, met een </tspan>
+					<tspan x="588" dy="56" unicode-bidi="embed">waarde van &quot; &amp; </tspan>
+					<tspan x="588" dy="56" unicode-bidi="embed">aantalMuntjes20 * 0.2 + </tspan>
+					<tspan x="588" dy="56" unicode-bidi="embed">aantalMuntjes50 * 0.5 &amp; &quot; </tspan>
+					<tspan x="588" dy="56" unicode-bidi="embed">euro.&quot;</tspan>
+				</text>
+			</g>
+			<g>
+				<path fill="#FFFFFF" stroke="#606060" stroke-width="4" stroke-dasharray="8,8" d="M 700,4368 L 700,4648 L 1344,4648 L 1344,4368 Z"/>
+				<polyline fill="none" stroke="#606060" stroke-width="4" stroke-dasharray="4,8" points="588,4508 700,4508"/>
+				<text x="1022" y="4385" fill="#505050" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+					<tspan x="1022" dy="56" unicode-bidi="embed">Volgende output en outputs </tspan>
+					<tspan x="1022" dy="56" unicode-bidi="embed">in for loop moeten op </tspan>
+					<tspan x="1022" dy="56" unicode-bidi="embed">dezelfde regel, maar dat kan </tspan>
+					<tspan x="1022" dy="56" unicode-bidi="embed">niet in Flowgorithm.</tspan>
+				</text>
+			</g>
+			<g>
+				<path fill="#D0FFD0" stroke="#70A070" stroke-width="4" stroke-dasharray="none" d="M 448,4732 L 392,4844 L 728,4844 L 784,4732 Z"/>
+				<text x="588" y="4749" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+					<tspan x="588" dy="56" unicode-bidi="embed">Output &quot;20: &quot;</tspan>
+				</text>
+			</g>
+			<g>
+				<path fill="#FFFFD0" stroke="#A0A070" stroke-width="4" stroke-dasharray="none" d="M 434,4928 L 434,5068 L 742,5068 L 742,4928 Z"/>
+				<polyline fill="none" stroke="#A0A070" stroke-width="4" stroke-dasharray="none" points="434,4956 742,4956"/>
+				<polyline fill="none" stroke="#A0A070" stroke-width="4" stroke-dasharray="none" points="462,4928 462,5068"/>
+				<text x="602" y="4973" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+					<tspan x="602" dy="56" unicode-bidi="embed">Integer i</tspan>
+				</text>
+			</g>
+			<g>
+				<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="896,5222 1064,5222 1064,5290"/>
+				<polygon fill="#404040" stroke="none" points="1064,5306 1079,5278 1048,5278"/>
+				<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="1064,5418 1064,5502 644,5502 644,5293"/>
+				<polygon fill="#404040" stroke="none" points="644,5278 628,5305 659,5305"/>
+				<g>
+					<path fill="#D0FFD0" stroke="#70A070" stroke-width="4" stroke-dasharray="none" d="M 952,5306 L 896,5418 L 1176,5418 L 1232,5306 Z"/>
+					<text x="1064" y="5323" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+						<tspan x="1064" dy="56" unicode-bidi="embed">Output &quot;+&quot;</tspan>
+					</text>
+				</g>
+				<g>
+					<path fill="#FFE0A0" stroke="#A08040" stroke-width="4" stroke-dasharray="none" d="M 336,5166 L 280,5222 L 336,5278 L 840,5278 L 896,5222 L 840,5166 Z"/>
+					<text x="588" y="5183" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+						<tspan x="588" dy="56" unicode-bidi="embed">i = 1 to aantalMuntjes20</tspan>
+					</text>
+				</g>
+				<text x="966" y="5141" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+					<tspan x="966" dy="56" unicode-bidi="embed">Next</tspan>
+				</text>
+				<text x="504" y="5281" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+					<tspan x="504" dy="56" unicode-bidi="embed">Done</tspan>
+				</text>
+			</g>
+			<g>
+				<path fill="#FFFFFF" stroke="#606060" stroke-width="4" stroke-dasharray="8,8" d="M 700,5586 L 700,5866 L 1344,5866 L 1344,5586 Z"/>
+				<polyline fill="none" stroke="#606060" stroke-width="4" stroke-dasharray="4,8" points="588,5726 700,5726"/>
+				<text x="1022" y="5603" fill="#505050" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+					<tspan x="1022" dy="56" unicode-bidi="embed">Volgende output en outputs </tspan>
+					<tspan x="1022" dy="56" unicode-bidi="embed">in for loop moeten op </tspan>
+					<tspan x="1022" dy="56" unicode-bidi="embed">dezelfde regel, maar dat kan </tspan>
+					<tspan x="1022" dy="56" unicode-bidi="embed">niet in Flowgorithm.</tspan>
+				</text>
+			</g>
+			<g>
+				<path fill="#D0FFD0" stroke="#70A070" stroke-width="4" stroke-dasharray="none" d="M 448,5950 L 392,6062 L 728,6062 L 784,5950 Z"/>
+				<text x="588" y="5967" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+					<tspan x="588" dy="56" unicode-bidi="embed">Output &quot;50: &quot;</tspan>
+				</text>
+			</g>
+			<g>
+				<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="896,6216 1064,6216 1064,6284"/>
+				<polygon fill="#404040" stroke="none" points="1064,6300 1079,6272 1048,6272"/>
+				<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="1064,6412 1064,6496 644,6496 644,6287"/>
+				<polygon fill="#404040" stroke="none" points="644,6272 628,6299 659,6299"/>
+				<g>
+					<path fill="#D0FFD0" stroke="#70A070" stroke-width="4" stroke-dasharray="none" d="M 952,6300 L 896,6412 L 1176,6412 L 1232,6300 Z"/>
+					<text x="1064" y="6317" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+						<tspan x="1064" dy="56" unicode-bidi="embed">Output &quot;+&quot;</tspan>
+					</text>
+				</g>
+				<g>
+					<path fill="#FFE0A0" stroke="#A08040" stroke-width="4" stroke-dasharray="none" d="M 336,6160 L 280,6216 L 336,6272 L 840,6272 L 896,6216 L 840,6160 Z"/>
+					<text x="588" y="6177" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+						<tspan x="588" dy="56" unicode-bidi="embed">i = 1 to aantalMuntjes50</tspan>
+					</text>
+				</g>
+				<text x="966" y="6135" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+					<tspan x="966" dy="56" unicode-bidi="embed">Next</tspan>
+				</text>
+				<text x="504" y="6275" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+					<tspan x="504" dy="56" unicode-bidi="embed">Done</tspan>
+				</text>
+			</g>
+		</g>
+	</g>
+</svg>
