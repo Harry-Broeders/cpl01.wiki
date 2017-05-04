@@ -29,4 +29,5 @@ foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedba
 ## Antwoorden op 'veel' gestelde vragen:
 
 - [Hoe maak je nu eigenlijk zo'n programma?](tafels_stap_voor_stap.md)
+- [Het inlezen van een letter werkt niet goed, wat is er aan de hand?](scanf_char.md)
 - [Hoe voorkom ik dat mijn programma rare dingen doet als in plaats van een getal een letter wordt ingetypt?](scanf.md)
