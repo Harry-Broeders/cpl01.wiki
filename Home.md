@@ -25,6 +25,8 @@ foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedba
 	- [Deeltoets 1.](2015-2016-kw4_deeltoets_1.md)
 	- [Deeltoets 2](2015-2016-kw4_deeltoets_2.md).
 	- [Herkansing](2015-2016-kw4_herkansing.md).
+- 2016-2017:
+	- [Deeltoets 1.](2016-2017_deeltoets_1.md)
 
 ## Antwoorden op 'veel' gestelde vragen:
 
