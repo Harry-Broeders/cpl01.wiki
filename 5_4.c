@@ -100,7 +100,7 @@ void printResistorValue(double value)
             metricPrefix = ' ';
             break;
         case 1 :
-            metricPrefix = 'K';
+            metricPrefix = 'k';
             break;
         case 2 :
             metricPrefix = 'M';

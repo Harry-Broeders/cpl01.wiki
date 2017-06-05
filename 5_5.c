@@ -120,7 +120,7 @@ void printResistorValue(double value)
             metricPrefix = ' ';
             break;
         case 1 :
-            metricPrefix = 'K';
+            metricPrefix = 'k';
             break;
         case 2 :
             metricPrefix = 'M';
@@ -182,7 +182,7 @@ int main(void)
         }
         else
         {
-            printf("This value does not belongs to the E12 series\n");
+            printf("This value does not belong to the E12 series\n");
         }
         printf("Do you want to continue? ");
         do
