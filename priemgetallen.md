@@ -163,7 +163,7 @@ int main(void)
 
 ## Uitwerking opdracht 2
 
-Het onderstaande C-programma kun je [hier](https://bitbucket.org/HR_ELEKTRO/cpl01/raw/0428d4dc4043fa1ae6ffee2ca7e2444360eaa095/priemgetallen/progs/primesAround) downloaden.
+Het onderstaande C-programma kun je [hier](https://bitbucket.org/HR_ELEKTRO/cpl01/raw/0428d4dc4043fa1ae6ffee2ca7e2444360eaa095/priemgetallen/progs/primesAround.c) downloaden.
 
 
 ```
