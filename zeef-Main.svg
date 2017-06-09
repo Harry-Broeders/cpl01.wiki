@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created by Flowgorithm 2.4.3 (http://flowgorithm.org) -->
+
+<svg xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg" version="1.1" width="1596" height="2758">
+	<rect x="0" y="0" width="1596" height="2758" fill="#FFFFFF"/>
+	<g>
+		<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="378,168 378,236"/>
+		<polygon fill="#404040" stroke="none" points="378,252 393,224 362,224"/>
+		<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="378,1876 378,2574"/>
+		<polygon fill="#404040" stroke="none" points="378,2590 393,2562 362,2562"/>
+		<g>
+			<path fill="#F0D0FF" stroke="#9070A0" stroke-width="4" stroke-dasharray="none" d="M 266,56 A 56,56 0 0,0 266,168 L 490,168 A 56,56 0 0,0 490,56 Z"/>
+			<text x="378" y="73" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+				<tspan x="378" dy="56" unicode-bidi="embed">Main</tspan>
+			</text>
+		</g>
+		<g>
+			<path fill="#F0D0FF" stroke="#9070A0" stroke-width="4" stroke-dasharray="none" d="M 266,2590 A 56,56 0 0,0 266,2702 L 490,2702 A 56,56 0 0,0 490,2590 Z"/>
+			<text x="378" y="2607" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+				<tspan x="378" dy="56" unicode-bidi="embed">End</tspan>
+			</text>
+		</g>
+		<g>
+			<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="378,392 378,460"/>
+			<polygon fill="#404040" stroke="none" points="378,476 393,448 362,448"/>
+			<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="378,616 378,684"/>
+			<polygon fill="#404040" stroke="none" points="378,700 393,672 362,672"/>
+			<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="378,812 378,880"/>
+			<polygon fill="#404040" stroke="none" points="378,896 393,868 362,868"/>
+			<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="378,1036 378,1118"/>
+			<polygon fill="#404040" stroke="none" points="378,1134 393,1106 362,1106"/>
+			<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="378,1246 378,1538"/>
+			<polygon fill="#404040" stroke="none" points="378,1554 393,1526 362,1526"/>
+			<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="378,1666 378,1748"/>
+			<polygon fill="#404040" stroke="none" points="378,1764 393,1736 362,1736"/>
+			<g>
+				<path fill="#FFFFD0" stroke="#A0A070" stroke-width="4" stroke-dasharray="none" d="M 56,252 L 56,392 L 700,392 L 700,252 Z"/>
+				<polyline fill="none" stroke="#A0A070" stroke-width="4" stroke-dasharray="none" points="56,280 700,280"/>
+				<polyline fill="none" stroke="#A0A070" stroke-width="4" stroke-dasharray="none" points="84,252 84,392"/>
+				<text x="392" y="297" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+					<tspan x="392" dy="56" unicode-bidi="embed">Boolean Array isPrime [20]</tspan>
+				</text>
+			</g>
+			<g>
+				<path fill="#FFFFD0" stroke="#A0A070" stroke-width="4" stroke-dasharray="none" d="M 224,476 L 224,616 L 532,616 L 532,476 Z"/>
+				<polyline fill="none" stroke="#A0A070" stroke-width="4" stroke-dasharray="none" points="224,504 532,504"/>
+				<polyline fill="none" stroke="#A0A070" stroke-width="4" stroke-dasharray="none" points="252,476 252,616"/>
+				<text x="392" y="521" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+					<tspan x="392" dy="56" unicode-bidi="embed">Integer n</tspan>
+				</text>
+			</g>
+			<g>
+				<path fill="#FFFFD0" stroke="#A0A070" stroke-width="4" stroke-dasharray="none" d="M 238,700 L 238,812 L 518,812 L 518,700 Z"/>
+				<text x="378" y="717" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+					<tspan x="378" dy="56" unicode-bidi="embed">n = 20</tspan>
+				</text>
+			</g>
+			<g>
+				<path fill="#FFFFD0" stroke="#A0A070" stroke-width="4" stroke-dasharray="none" d="M 224,896 L 224,1036 L 532,1036 L 532,896 Z"/>
+				<polyline fill="none" stroke="#A0A070" stroke-width="4" stroke-dasharray="none" points="224,924 532,924"/>
+				<polyline fill="none" stroke="#A0A070" stroke-width="4" stroke-dasharray="none" points="252,896 252,1036"/>
+				<text x="392" y="941" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+					<tspan x="392" dy="56" unicode-bidi="embed">Integer i</tspan>
+				</text>
+			</g>
+			<g>
+				<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="546,1190 742,1190 742,1258"/>
+				<polygon fill="#404040" stroke="none" points="742,1274 757,1246 726,1246"/>
+				<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="742,1386 742,1470 434,1470 434,1261"/>
+				<polygon fill="#404040" stroke="none" points="434,1246 418,1273 449,1273"/>
+				<g>
+					<path fill="#FFFFD0" stroke="#A0A070" stroke-width="4" stroke-dasharray="none" d="M 546,1274 L 546,1386 L 938,1386 L 938,1274 Z"/>
+					<text x="742" y="1291" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+						<tspan x="742" dy="56" unicode-bidi="embed">isPrime[i] = true</tspan>
+					</text>
+				</g>
+				<g>
+					<path fill="#FFE0A0" stroke="#A08040" stroke-width="4" stroke-dasharray="none" d="M 266,1134 L 210,1190 L 266,1246 L 490,1246 L 546,1190 L 490,1134 Z"/>
+					<text x="378" y="1151" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+						<tspan x="378" dy="56" unicode-bidi="embed">i = 0 to n-1</tspan>
+					</text>
+				</g>
+				<text x="616" y="1109" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+					<tspan x="616" dy="56" unicode-bidi="embed">Next</tspan>
+				</text>
+				<text x="294" y="1249" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+					<tspan x="294" dy="56" unicode-bidi="embed">Done</tspan>
+				</text>
+			</g>
+			<g>
+				<path fill="#F0D0FF" stroke="#9070A0" stroke-width="4" stroke-dasharray="none" d="M 154,1554 L 154,1666 L 602,1666 L 602,1554 Z"/>
+				<polyline fill="none" stroke="#9070A0" stroke-width="4" stroke-dasharray="none" points="182,1554 182,1666"/>
+				<polyline fill="none" stroke="#9070A0" stroke-width="4" stroke-dasharray="none" points="574,1554 574,1666"/>
+				<text x="378" y="1571" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+					<tspan x="378" dy="56" unicode-bidi="embed">zeef(isPrime, n)</tspan>
+				</text>
+			</g>
+			<g>
+				<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="546,1820 952,1820 952,1888"/>
+				<polygon fill="#404040" stroke="none" points="952,1904 967,1876 936,1876"/>
+				<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="952,2422 952,2506 434,2506 434,1891"/>
+				<polygon fill="#404040" stroke="none" points="434,1876 418,1903 449,1903"/>
+				<g>
+					<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="1190,2030 1372,2030 1372,2168"/>
+					<polygon fill="#404040" stroke="none" points="1372,2184 1387,2156 1356,2156"/>
+					<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="1372,2296 1372,2394 995,2394"/>
+					<polygon fill="#404040" stroke="none" points="980,2394 1007,2409 1007,2378"/>
+					<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="714,2030 546,2030 546,2394 908,2394"/>
+					<polygon fill="#404040" stroke="none" points="924,2394 896,2378 896,2409"/>
+					<g>
+						<path fill="#FFD0D0" stroke="#A07070" stroke-width="4" stroke-dasharray="none" d="M 952,1904 L 700,2030 L 952,2156 L 1204,2030 Z"/>
+						<text x="952" y="1963" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+							<tspan x="952" dy="56" unicode-bidi="embed">isPrime[i] == </tspan>
+							<tspan x="952" dy="56" unicode-bidi="embed">true</tspan>
+						</text>
+					</g>
+					<g>
+						<path fill="#D0FFD0" stroke="#70A070" stroke-width="4" stroke-dasharray="none" d="M 1260,2184 L 1204,2296 L 1484,2296 L 1540,2184 Z"/>
+						<text x="1372" y="2201" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+							<tspan x="1372" dy="56" unicode-bidi="embed">Output i</tspan>
+						</text>
+					</g>
+					<g>
+					</g>
+					<ellipse cx="952" cy="2394" rx="28" ry="28" fill="#FFD0D0" stroke="#A07070" stroke-width="4"/>
+					<text x="1274" y="1949" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+						<tspan x="1274" dy="56" unicode-bidi="embed">True</tspan>
+					</text>
+					<text x="616" y="1949" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+						<tspan x="616" dy="56" unicode-bidi="embed">False</tspan>
+					</text>
+				</g>
+				<g>
+					<path fill="#FFE0A0" stroke="#A08040" stroke-width="4" stroke-dasharray="none" d="M 266,1764 L 210,1820 L 266,1876 L 490,1876 L 546,1820 L 490,1764 Z"/>
+					<text x="378" y="1781" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+						<tspan x="378" dy="56" unicode-bidi="embed">i = 0 to n-1</tspan>
+					</text>
+				</g>
+				<text x="616" y="1739" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+					<tspan x="616" dy="56" unicode-bidi="embed">Next</tspan>
+				</text>
+				<text x="294" y="1879" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+					<tspan x="294" dy="56" unicode-bidi="embed">Done</tspan>
+				</text>
+			</g>
+		</g>
+	</g>
+</svg>
