@@ -17,7 +17,7 @@ Alle onderstaande programma's zijn geschreven in C99 en bij het compileren moete
 	- [Getallen van 1 tot 100 uitschrijven](#getallen-van-1-tot-100-uitschrijven)
 	- [Getallen van 1 tot 1000 uitschrijven](#getallen-van-1-tot-1000-uitschrijven)
 - [abc-formule](#abc-formule)
-- [Omdraaien](#omdraaien)
+- [Omdraaien](#markdown-header-omdraaien)
 - [Onvoldoendes](#onvoldoendes)
 - [Uniek](#uniek)
 - [8 bits binair naar integer](#8-bits-binair-naar-integer)
@@ -297,7 +297,6 @@ In de uitwerking worden de volgende C-features gebruikt: `int`, `double`, `if`, 
 Uitwerking: [abc.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/21bb778913f197417fff700caa6f9a774fd2161d/extra_oefeningen_2/progs/abc.c?at=master).
 
 ## Omdraaien
-<a id="omdraaien"></a>
 
 Schrijf een functie `reverse` waarmee de inhoud van een rij gehele getallen omgedraaid kan worden.
 Als de rij de getallen 0, 1, 2 en 3 bevat dan moet de rij na afloop van de functie de getallen 3, 2, 1 en 0 bevatten.
