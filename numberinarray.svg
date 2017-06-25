@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created by Flowgorithm 2.4.3 (http://flowgorithm.org) -->
+
+<svg xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg" version="1.1" width="1624" height="3794">
+	<rect x="0" y="0" width="1624" height="3794" fill="#FFFFFF"/>
+	<g>
+		<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="420,168 420,236"/>
+		<polygon fill="#404040" stroke="none" points="420,252 435,224 404,224"/>
+		<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="420,3542 420,3610"/>
+		<polygon fill="#404040" stroke="none" points="420,3626 435,3598 404,3598"/>
+		<g>
+			<path fill="#F0D0FF" stroke="#9070A0" stroke-width="4" stroke-dasharray="none" d="M 308,56 A 56,56 0 0,0 308,168 L 532,168 A 56,56 0 0,0 532,56 Z"/>
+			<text x="420" y="73" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+				<tspan x="420" dy="56" unicode-bidi="embed">Main</tspan>
+			</text>
+		</g>
+		<g>
+			<path fill="#F0D0FF" stroke="#9070A0" stroke-width="4" stroke-dasharray="none" d="M 308,3626 A 56,56 0 0,0 308,3738 L 532,3738 A 56,56 0 0,0 532,3626 Z"/>
+			<text x="420" y="3643" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+				<tspan x="420" dy="56" unicode-bidi="embed">End</tspan>
+			</text>
+		</g>
+		<g>
+			<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="420,392 420,460"/>
+			<polygon fill="#404040" stroke="none" points="420,476 435,448 404,448"/>
+			<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="420,588 420,656"/>
+			<polygon fill="#404040" stroke="none" points="420,672 435,644 404,644"/>
+			<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="420,812 420,880"/>
+			<polygon fill="#404040" stroke="none" points="420,896 435,868 404,868"/>
+			<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="420,1036 420,1118"/>
+			<polygon fill="#404040" stroke="none" points="420,1134 435,1106 404,1106"/>
+			<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="420,1246 420,1538"/>
+			<polygon fill="#404040" stroke="none" points="420,1554 435,1526 404,1526"/>
+			<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="420,1694 420,1762"/>
+			<polygon fill="#404040" stroke="none" points="420,1778 435,1750 404,1750"/>
+			<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="420,1890 420,1958"/>
+			<polygon fill="#404040" stroke="none" points="420,1974 435,1946 404,1946"/>
+			<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="420,2142 420,2210"/>
+			<polygon fill="#404040" stroke="none" points="420,2226 435,2198 404,2198"/>
+			<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="420,2366 420,2434"/>
+			<polygon fill="#404040" stroke="none" points="420,2450 435,2422 404,2422"/>
+			<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="420,2562 420,2644"/>
+			<polygon fill="#404040" stroke="none" points="420,2660 435,2632 404,2632"/>
+			<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="420,2772 420,3414"/>
+			<polygon fill="#404040" stroke="none" points="420,3430 435,3402 404,3402"/>
+			<g>
+				<path fill="#FFFFD0" stroke="#A0A070" stroke-width="4" stroke-dasharray="none" d="M 252,252 L 252,392 L 588,392 L 588,252 Z"/>
+				<polyline fill="none" stroke="#A0A070" stroke-width="4" stroke-dasharray="none" points="252,280 588,280"/>
+				<polyline fill="none" stroke="#A0A070" stroke-width="4" stroke-dasharray="none" points="280,252 280,392"/>
+				<text x="434" y="297" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+					<tspan x="434" dy="56" unicode-bidi="embed">Integer size</tspan>
+				</text>
+			</g>
+			<g>
+				<path fill="#FFFFD0" stroke="#A0A070" stroke-width="4" stroke-dasharray="none" d="M 280,476 L 280,588 L 560,588 L 560,476 Z"/>
+				<text x="420" y="493" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+					<tspan x="420" dy="56" unicode-bidi="embed">size = 60</tspan>
+				</text>
+			</g>
+			<g>
+				<path fill="#FFFFD0" stroke="#A0A070" stroke-width="4" stroke-dasharray="none" d="M 126,672 L 126,812 L 714,812 L 714,672 Z"/>
+				<polyline fill="none" stroke="#A0A070" stroke-width="4" stroke-dasharray="none" points="126,700 714,700"/>
+				<polyline fill="none" stroke="#A0A070" stroke-width="4" stroke-dasharray="none" points="154,672 154,812"/>
+				<text x="434" y="717" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+					<tspan x="434" dy="56" unicode-bidi="embed">Integer Array array [size]</tspan>
+				</text>
+			</g>
+			<g>
+				<path fill="#FFFFD0" stroke="#A0A070" stroke-width="4" stroke-dasharray="none" d="M 266,896 L 266,1036 L 574,1036 L 574,896 Z"/>
+				<polyline fill="none" stroke="#A0A070" stroke-width="4" stroke-dasharray="none" points="266,924 574,924"/>
+				<polyline fill="none" stroke="#A0A070" stroke-width="4" stroke-dasharray="none" points="294,896 294,1036"/>
+				<text x="434" y="941" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+					<tspan x="434" dy="56" unicode-bidi="embed">Integer i</tspan>
+				</text>
+			</g>
+			<g>
+				<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="630,1190 896,1190 896,1258"/>
+				<polygon fill="#404040" stroke="none" points="896,1274 911,1246 880,1246"/>
+				<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="896,1386 896,1470 476,1470 476,1261"/>
+				<polygon fill="#404040" stroke="none" points="476,1246 460,1273 491,1273"/>
+				<g>
+					<path fill="#FFFFD0" stroke="#A0A070" stroke-width="4" stroke-dasharray="none" d="M 630,1274 L 630,1386 L 1162,1386 L 1162,1274 Z"/>
+					<text x="896" y="1291" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+						<tspan x="896" dy="56" unicode-bidi="embed">array[i] = random(9) + 1</tspan>
+					</text>
+				</g>
+				<g>
+					<path fill="#FFE0A0" stroke="#A08040" stroke-width="4" stroke-dasharray="none" d="M 266,1134 L 210,1190 L 266,1246 L 574,1246 L 630,1190 L 574,1134 Z"/>
+					<text x="420" y="1151" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+						<tspan x="420" dy="56" unicode-bidi="embed">i = 0 to size - 1</tspan>
+					</text>
+				</g>
+				<text x="700" y="1109" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+					<tspan x="700" dy="56" unicode-bidi="embed">Next</tspan>
+				</text>
+				<text x="336" y="1249" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+					<tspan x="336" dy="56" unicode-bidi="embed">Done</tspan>
+				</text>
+			</g>
+			<g>
+				<path fill="#FFFFD0" stroke="#A0A070" stroke-width="4" stroke-dasharray="none" d="M 238,1554 L 238,1694 L 602,1694 L 602,1554 Z"/>
+				<polyline fill="none" stroke="#A0A070" stroke-width="4" stroke-dasharray="none" points="238,1582 602,1582"/>
+				<polyline fill="none" stroke="#A0A070" stroke-width="4" stroke-dasharray="none" points="266,1554 266,1694"/>
+				<text x="434" y="1599" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+					<tspan x="434" dy="56" unicode-bidi="embed">Integer count</tspan>
+				</text>
+			</g>
+			<g>
+				<path fill="#FFFFD0" stroke="#A0A070" stroke-width="4" stroke-dasharray="none" d="M 280,1778 L 280,1890 L 560,1890 L 560,1778 Z"/>
+				<text x="420" y="1795" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+					<tspan x="420" dy="56" unicode-bidi="embed">count = 0</tspan>
+				</text>
+			</g>
+			<g>
+				<path fill="#D0FFD0" stroke="#70A070" stroke-width="4" stroke-dasharray="none" d="M 140,1974 L 56,2142 L 700,2142 L 784,1974 Z"/>
+				<text x="420" y="1991" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+					<tspan x="420" dy="56" unicode-bidi="embed">Output &quot;Welk nummer moet </tspan>
+					<tspan x="420" dy="56" unicode-bidi="embed">geteld worden?&quot;</tspan>
+				</text>
+			</g>
+			<g>
+				<path fill="#FFFFD0" stroke="#A0A070" stroke-width="4" stroke-dasharray="none" d="M 266,2226 L 266,2366 L 574,2366 L 574,2226 Z"/>
+				<polyline fill="none" stroke="#A0A070" stroke-width="4" stroke-dasharray="none" points="266,2254 574,2254"/>
+				<polyline fill="none" stroke="#A0A070" stroke-width="4" stroke-dasharray="none" points="294,2226 294,2366"/>
+				<text x="434" y="2271" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+					<tspan x="434" dy="56" unicode-bidi="embed">Integer c</tspan>
+				</text>
+			</g>
+			<g>
+				<path fill="#D0E0FF" stroke="#7080A0" stroke-width="4" stroke-dasharray="none" d="M 308,2450 L 252,2562 L 532,2562 L 588,2450 Z"/>
+				<text x="420" y="2467" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+					<tspan x="420" dy="56" unicode-bidi="embed">Input c</tspan>
+				</text>
+			</g>
+			<g>
+				<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="630,2716 966,2716 966,2784"/>
+				<polygon fill="#404040" stroke="none" points="966,2800 981,2772 950,2772"/>
+				<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="966,3262 966,3346 476,3346 476,2787"/>
+				<polygon fill="#404040" stroke="none" points="476,2772 460,2799 491,2799"/>
+				<g>
+					<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="1134,2898 1358,2898 1358,3008"/>
+					<polygon fill="#404040" stroke="none" points="1358,3024 1373,2996 1342,2996"/>
+					<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="1358,3136 1358,3234 1009,3234"/>
+					<polygon fill="#404040" stroke="none" points="994,3234 1021,3249 1021,3218"/>
+					<polyline fill="none" stroke="#404040" stroke-width="7" stroke-dasharray="none" points="798,2898 630,2898 630,3234 922,3234"/>
+					<polygon fill="#404040" stroke="none" points="938,3234 910,3218 910,3249"/>
+					<g>
+						<path fill="#FFD0D0" stroke="#A07070" stroke-width="4" stroke-dasharray="none" d="M 966,2800 L 784,2898 L 966,2996 L 1148,2898 Z"/>
+						<text x="966" y="2859" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+							<tspan x="966" dy="56" unicode-bidi="embed">array[i] == c</tspan>
+						</text>
+					</g>
+					<g>
+						<path fill="#FFFFD0" stroke="#A0A070" stroke-width="4" stroke-dasharray="none" d="M 1148,3024 L 1148,3136 L 1568,3136 L 1568,3024 Z"/>
+						<text x="1358" y="3041" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+							<tspan x="1358" dy="56" unicode-bidi="embed">count = count + 1</tspan>
+						</text>
+					</g>
+					<g>
+					</g>
+					<ellipse cx="966" cy="3234" rx="28" ry="28" fill="#FFD0D0" stroke="#A07070" stroke-width="4"/>
+					<text x="1218" y="2817" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+						<tspan x="1218" dy="56" unicode-bidi="embed">True</tspan>
+					</text>
+					<text x="700" y="2817" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+						<tspan x="700" dy="56" unicode-bidi="embed">False</tspan>
+					</text>
+				</g>
+				<g>
+					<path fill="#FFE0A0" stroke="#A08040" stroke-width="4" stroke-dasharray="none" d="M 266,2660 L 210,2716 L 266,2772 L 574,2772 L 630,2716 L 574,2660 Z"/>
+					<text x="420" y="2677" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+						<tspan x="420" dy="56" unicode-bidi="embed">i = 0 to size - 1</tspan>
+					</text>
+				</g>
+				<text x="700" y="2635" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+					<tspan x="700" dy="56" unicode-bidi="embed">Next</tspan>
+				</text>
+				<text x="336" y="2775" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+					<tspan x="336" dy="56" unicode-bidi="embed">Done</tspan>
+				</text>
+			</g>
+			<g>
+				<path fill="#D0FFD0" stroke="#70A070" stroke-width="4" stroke-dasharray="none" d="M 280,3430 L 224,3542 L 560,3542 L 616,3430 Z"/>
+				<text x="420" y="3447" fill="#000000" font-family="Arial" font-size="32pt" text-anchor="middle" direction="ltr">
+					<tspan x="420" dy="56" unicode-bidi="embed">Output count</tspan>
+				</text>
+			</g>
+		</g>
+	</g>
+</svg>
