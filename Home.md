@@ -7,29 +7,30 @@ foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedba
 
 ## Extra studiemateriaal:
 
-- [Stap voor stap uitwerking van een eenvoudige C opdracht](tafels_stap_voor_stap.md)
-- [Debuggen met Code::Blocks](debuggen.md)
-- [Nog een stap voor stap uitwerking van een eenvoudige C opdracht](cosinus_stap_voor_stap.md)
-- [Extra oefeningen 1](extra_oefeningen_1.md)
-- [Gebruik, op een PC, `double` in plaats van `float`](double.md)
-- [Voorbeelden van functies in C.](functies.md)
-- [Uitwerkingen assignments week 5](week5.md)
-- [Extra oefeningen 2](extra_oefeningen_2.md)
-- [Extra oefeningen met priemgetallen](priemgetallen.md)
-- [Een stapje verder: Sudoku puzzels oplossen](sudoku.md)
+- [Stap voor stap uitwerking van een eenvoudige C opdracht](tafels_stap_voor_stap.md).
+- [Debuggen met Code::Blocks](debuggen.md).
+- [Nog een stap voor stap uitwerking van een eenvoudige C opdracht](cosinus_stap_voor_stap.md).
+- [Extra oefeningen 1](extra_oefeningen_1.md).
+- [Gebruik, op een PC, `double` in plaats van `float`](double.md).
+- [Voorbeelden van functies in C.](functies.md).
+- [Uitwerkingen assignments week 5](week5.md).
+- [Extra oefeningen 2](extra_oefeningen_2.md).
+- [Extra oefeningen met priemgetallen](priemgetallen.md).
+- [Een stapje verder: Sudoku puzzels oplossen](sudoku.md).
 
 ## Toetsing
 - 2015-2016 kwartaal 2:
-	- [Deeltoets 1](2015-2016-kw2_deeltoets_1.md)
+	- [Deeltoets 1](2015-2016-kw2_deeltoets_1.md).
 	- [Deeltoets 2](2015-2016-kw2_deeltoets_2.md).
 	- [Herkansing](2015-2016-kw2_herkansing.md).
 - 2015-2016 kwartaal 4:
-	- [Deeltoets 1](2015-2016-kw4_deeltoets_1.md)
+	- [Deeltoets 1](2015-2016-kw4_deeltoets_1.md).
 	- [Deeltoets 2](2015-2016-kw4_deeltoets_2.md).
 	- [Herkansing](2015-2016-kw4_herkansing.md).
 - 2016-2017:
-	- [Deeltoets 1](2016-2017_deeltoets_1.md)
-	- [Deeltoets 2](2016-2017_deeltoets_2.md)
+	- [Deeltoets 1](2016-2017_deeltoets_1.md).
+	- [Deeltoets 2](2016-2017_deeltoets_2.md).
+	- [Herkansing](2016-2017-herkansing.md).
 
 ## Antwoorden op 'veel' gestelde vragen:
 
