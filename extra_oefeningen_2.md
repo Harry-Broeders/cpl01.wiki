@@ -10,7 +10,7 @@ Bedenk wel dat er altijd vele oplossingen mogelijk zijn.
 Alle onderstaande programma's zijn geschreven in C99 en bij het compileren moeten de volgende opties worden gebruikt: `-std=c99 -pedantic -Wall`.
 
 - [Perfecte getallen](#markdown-header-perfecte-getallen)
-- [Minimum](#minimum)
+- [Minimum](#markdown-header-minimum)
 - [Binair afdrukken van een integer](#binair-afdrukken-van-een-integer)
 - [Getallen uitschrijven](#getallen-uitschrijven)
 	- [Getallen van 1 tot 10 uitschrijven](#getallen-van-1-tot-10-uitschrijven)
