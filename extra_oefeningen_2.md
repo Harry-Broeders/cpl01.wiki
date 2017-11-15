@@ -28,6 +28,7 @@ Alle onderstaande programma's zijn geschreven in C99 en bij het compileren moete
 - [Efficiëntere uniek](#efficintere-uniek)
 
 ## Perfecte getallen
+<a>name="perfecte-getallen"</a>
 Een perfect getal is een getal dat gelijk is aan de som van al zijn eigen delers (behalve zichzelf).
 Bijvoorbeeld: 28 is (slechts) deelbaar door 14, 7, 4, 2 en 1 en 14 + 7 + 4 + 2 + 1 = 28, dus 28 is een perfect getal.
 Zie eventueel voor verdere uitleg [https://nl.wikipedia.org/wiki/Perfect_getal](https://nl.wikipedia.org/wiki/Perfect_getal).
