@@ -25,7 +25,7 @@ Alle onderstaande programma's zijn geschreven in C99 en bij het compileren moete
 - [Vervang spaties door underscores](#markdown-header-vervang-spaties-door-underscores)
 - [Spiegelwoord](#markdown-header-spiegelwoord)
 - [CamelCase](#markdown-header-camelcase)
-- [Efficiëntere uniek](#markdown-header-efficintere-uniek)
+- [Efficiëntere uniek](#markdown-header-efficientere-uniek)
 
 ## Perfecte getallen
 Een perfect getal is een getal dat gelijk is aan de som van al zijn eigen delers (behalve zichzelf).
