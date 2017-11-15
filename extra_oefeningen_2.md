@@ -11,24 +11,23 @@ Alle onderstaande programma's zijn geschreven in C99 en bij het compileren moete
 
 - [Perfecte getallen](#markdown-header-perfecte-getallen)
 - [Minimum](#markdown-header-minimum)
-- [Binair afdrukken van een integer](#binair-afdrukken-van-een-integer)
-- [Getallen uitschrijven](#getallen-uitschrijven)
-	- [Getallen van 1 tot 10 uitschrijven](#getallen-van-1-tot-10-uitschrijven)
-	- [Getallen van 1 tot 100 uitschrijven](#getallen-van-1-tot-100-uitschrijven)
-	- [Getallen van 1 tot 1000 uitschrijven](#getallen-van-1-tot-1000-uitschrijven)
-- [abc-formule](#abc-formule)
+- [Binair afdrukken van een integer](#markdown-header-binair-afdrukken-van-een-integer)
+- [Getallen uitschrijven](#markdown-header-getallen-uitschrijven)
+	- [Getallen van 1 tot 10 uitschrijven](#markdown-header-getallen-van-1-tot-10-uitschrijven)
+	- [Getallen van 1 tot 100 uitschrijven](#markdown-header-getallen-van-1-tot-100-uitschrijven)
+	- [Getallen van 1 tot 1000 uitschrijven](#markdown-header-getallen-van-1-tot-1000-uitschrijven)
+- [abc-formule](#markdown-header-abc-formule)
 - [Omdraaien](#markdown-header-omdraaien)
-- [Onvoldoendes](#onvoldoendes)
-- [Uniek](#uniek)
-- [8 bits binair naar integer](#8-bits-binair-naar-integer)
-- [Magisch vierkant](#magisch-vierkant)
-- [Vervang spaties door underscores](#vervang-spaties-door-underscores)
-- [Spiegelwoord](#spiegelwoord)
-- [CamelCase](#camelcase)
-- [Efficiëntere uniek](#efficintere-uniek)
+- [Onvoldoendes](#markdown-header-onvoldoendes)
+- [Uniek](#markdown-header-uniek)
+- [8 bits binair naar integer](#markdown-header-8-bits-binair-naar-integer)
+- [Magisch vierkant](#markdown-header-magisch-vierkant)
+- [Vervang spaties door underscores](#markdown-header-vervang-spaties-door-underscores)
+- [Spiegelwoord](#markdown-header-spiegelwoord)
+- [CamelCase](#markdown-header-camelcase)
+- [Efficiëntere uniek](#markdown-header-efficintere-uniek)
 
 ## Perfecte getallen
-<a>name="perfecte-getallen"</a>
 Een perfect getal is een getal dat gelijk is aan de som van al zijn eigen delers (behalve zichzelf).
 Bijvoorbeeld: 28 is (slechts) deelbaar door 14, 7, 4, 2 en 1 en 14 + 7 + 4 + 2 + 1 = 28, dus 28 is een perfect getal.
 Zie eventueel voor verdere uitleg [https://nl.wikipedia.org/wiki/Perfect_getal](https://nl.wikipedia.org/wiki/Perfect_getal).
