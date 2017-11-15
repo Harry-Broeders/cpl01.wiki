@@ -31,6 +31,9 @@ foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedba
 	- [Deeltoets 1](2016-2017_deeltoets_1.md).
 	- [Deeltoets 2](2016-2017_deeltoets_2.md).
 	- [Herkansing](2016-2017_herkansing.md).
+- 2017-2018:
+	- [Toets](2017-2018_toets.md).
+	- Herkansing.
 
 ## Antwoorden op 'veel' gestelde vragen:
 
