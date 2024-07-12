@@ -2,6 +2,8 @@
 
 Dit repository is bedoeld voor studenten en docenten van de opleiding Elektrotechniek van de Hogeschool Rotterdam en wordt gebruikt om aanvullend studiemateriaal voor de module "CPL01 - Programmeren in C" te ontwikkelen en te verspreiden.
 
+**Deze module wordt niet meer aangeboden en is voor het laatst in het studiejaar 2017-2018 gegeven.**
+
 De informatie in dit repository is zoals alle mensenwerk niet
 foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een [issue](https://bitbucket.org/HR_ELEKTRO/cpl01/issues?status=new&status=open://) aan.
 
