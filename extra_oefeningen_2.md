@@ -1,7 +1,7 @@
 # Extra oefeningen 2
 
 Deze pagina bevat extra oefenopgaven met uitwerkingen.
-Deze oefeningen zijn een vervolg op [extra oefeningen 1](extra_oefeningen_1.md).
+Deze oefeningen zijn een vervolg op [extra oefeningen 1](extra_oefeningen_1).
 In deze opgaven wordt niet alleen gebruik gemaakt van onthouden, rekenen, beslissen, herhalen, in- en output, maar ook van functies en array's.
 
 Bij elke opdracht staat vermeld welke C-features in de uitwerking worden gebruikt.
@@ -73,7 +73,7 @@ In de uitwerking worden de volgende C-features gebruikt: `int`, vergelijken, boo
 
 Uitwerking: [isPerfect.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/21bb778913f197417fff700caa6f9a774fd2161d/extra_oefeningen_2/progs/perfect.c?at=master).
 
-Hoewel dit een eenvoudige functie is zijn er toch heel veel mogelijke oplossingen, zie [21 goede antwoorden op een eenvoudige programmeervraag](goede_antwoorden.md).
+Hoewel dit een eenvoudige functie is zijn er toch heel veel mogelijke oplossingen, zie [21 goede antwoorden op een eenvoudige programmeervraag](goede_antwoorden).
 
 ## Minimum
 

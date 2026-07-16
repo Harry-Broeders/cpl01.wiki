@@ -39,7 +39,7 @@ Daarna moet het programma de bij deze orde behorende magische constante afdrukke
  
 In de uitwerking worden de volgende C-features gebruikt: `int`, rekenen, `while`, `scanf`, `printf` en `fflush`.
 
-Als je `fflush` nog niet kent, lees dan: [Hoe voorkom ik dat mijn programma rare dingen doet als in plaats van een getal een letter wordt ingetypt?](scanf.md).
+Als je `fflush` nog niet kent, lees dan: [Hoe voorkom ik dat mijn programma rare dingen doet als in plaats van een getal een letter wordt ingetypt?](scanf).
 
 Uitwerking: [magische_constante.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/21bb778913f197417fff700caa6f9a774fd2161d/extra_oefeningen_1/progs/magische_constante.c?at=master).
 
@@ -64,7 +64,7 @@ Als een getal `y` niet deelbaar is door 2 dan is `y % 2` gelijk aan 1.
 
 In de uitwerking worden de volgende C-features gebruikt: `int`, rekenen (inclusief modulo `%`), `if`, `else`, `do while`, `scanf`, `printf` en `fflush`.
 
-Als je `fflush` nog niet kent, lees dan: [Hoe voorkom ik dat mijn programma rare dingen doet als in plaats van een getal een letter wordt ingetypt?](scanf.md).
+Als je `fflush` nog niet kent, lees dan: [Hoe voorkom ik dat mijn programma rare dingen doet als in plaats van een getal een letter wordt ingetypt?](scanf).
 
 Uitwerking: [evenoneven.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/21bb778913f197417fff700caa6f9a774fd2161d/extra_oefeningen_1/progs/evenoneven.c?at=master).
 
@@ -101,7 +101,7 @@ Deze opdracht is veel moeilijker dan hij lijkt.
 
 In de uitwerking worden de volgende C-features gebruikt: `char`, `int`, rekenen (inclusief modulo `%`), `do while`, `for`, `scanf`, `printf` en `fflush`.
 
-Als je `fflush` nog niet kent, lees dan: [Hoe voorkom ik dat mijn programma rare dingen doet als in plaats van een getal een letter wordt ingetypt?](scanf.md).
+Als je `fflush` nog niet kent, lees dan: [Hoe voorkom ik dat mijn programma rare dingen doet als in plaats van een getal een letter wordt ingetypt?](scanf).
 
 Uitwerking: [kerstboom.c](https://bitbucket.org/HR_ELEKTRO/cpl01/src/21bb778913f197417fff700caa6f9a774fd2161d/extra_oefeningen_1/progs/kerstboom.c?at=master).
 

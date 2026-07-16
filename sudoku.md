@@ -1,10 +1,10 @@
 # Een stapje verder: Sudoku puzzels oplossen #
 
-Bij de module [CPL01](Home.md) heb je de basisbeginselen van de programmeertaal C geleerd.
+Bij de module [CPL01](Home) heb je de basisbeginselen van de programmeertaal C geleerd.
 
 Als je het leuk of belangrijk vindt om je programmeervaardigheden verder te ontwikkelen dan kun je met behulp van het onderstaande document stap voor stap een programma leren ontwikkelen dat Sudoku puzzels op kan lossen.
 
-Daarbij leer je ook de niet bij [CPL01](Home.md) behandelde onderwerpen:
+Daarbij leer je ook de niet bij [CPL01](Home) behandelde onderwerpen:
 
 - [recursieve functies](https://nl.wikipedia.org/wiki/Recursie\_\%28informatica\%29);
 - [backtracking](https://nl.wikipedia.org/wiki/Backtracking);
