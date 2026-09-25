@@ -1,6 +1,6 @@
 # CPL01 - Programmeren in C
 
-Deze repository is bedoeld voor studenten en docenten van de opleiding Elektrotechniek van de Hogeschool Rotterdam en werd gebruikt om aanvullend studiemateriaal voor de *niet meer bestaande* module "CPL01 - Programmeren in C" te ontwikkelen en te verspreiden.
+Deze repository was bedoeld voor studenten en docenten van de opleiding Elektrotechniek van de Hogeschool Rotterdam en werd gebruikt om aanvullend studiemateriaal voor de *niet meer bestaande* module "CPL01 - Programmeren in C" te ontwikkelen en te verspreiden.
 
 **Deze module wordt niet meer aangeboden en is voor het laatst in het studiejaar 2017-2018 gegeven.**
 
